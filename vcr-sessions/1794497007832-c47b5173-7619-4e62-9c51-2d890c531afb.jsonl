@@ -343,3 +343,5 @@
 {"executionId":"48fd3b6c-5815-4bfa-b053-c2463d4578ea","exitCode":0,"doc":1,"seq":342,"ms":471297038,"op":"task.processEnd"}
 {"executionId":"48fd3b6c-5815-4bfa-b053-c2463d4578ea","doc":1,"seq":343,"ms":471297040,"op":"task.end"}
 {"executionId":"80c6fb78-6ab9-4140-82ef-eaeabbc5c2bb","name":"C/C++: g++ build and debug active file","type":"cppdbg","noDebug":true,"doc":1,"seq":344,"ms":471297048,"op":"debug.start"}
+{"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":345,"ms":599877470,"op":"source.context"}
+{"executionId":"80c6fb78-6ab9-4140-82ef-eaeabbc5c2bb","doc":1,"seq":346,"ms":599877470,"op":"debug.end"}
