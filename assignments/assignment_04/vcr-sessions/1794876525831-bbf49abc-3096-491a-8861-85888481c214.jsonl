@@ -911,3 +911,4 @@
 {"executionId":"d67f38ad-52b3-45c8-b061-855cbd5f915b","terminalId":"c618185d-c527-4781-9e3a-8c59efa9e1aa","data":"\r\nError: Decimal number must be between 0 and 15.\r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Exit\r\nEnter your choice : ","doc":3,"seq":910,"ms":91810045,"op":"terminal.output"}
 {"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":911,"ms":220360941,"op":"source.context"}
 {"doc":1,"seq":912,"ms":220360941,"op":"close"}
+{"seq":913,"ms":220395005,"op":"end"}

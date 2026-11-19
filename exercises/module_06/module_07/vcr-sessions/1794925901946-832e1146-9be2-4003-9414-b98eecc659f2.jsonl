@@ -4,3 +4,4 @@
 {"source":"watcher","doc":1,"seq":3,"ms":84,"op":"fs.create"}
 {"source":"workspace","doc":1,"seq":4,"ms":27339,"op":"fs.delete"}
 {"source":"watcher","doc":1,"seq":5,"ms":27419,"op":"fs.delete"}
+{"seq":6,"ms":171018890,"op":"end"}
