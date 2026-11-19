@@ -1,0 +1,4 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_08/months.cpp","startedAt":"2026-11-19T15:29:24.543Z","attemptId":"44808e7a-fb7f-4965-a38e-1084ab6ab643","segmentId":"005ddac4-529f-48ef-a133-9fcebdf12a9a","sourceWindowId":"0bd51735-f6eb-4245-b6f5-9c42f1a6ed79","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-173,"op":"source.context"}
+{"source":"workspace","path":".","doc":1,"seq":2,"ms":-173,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":3,"ms":-87,"op":"fs.create"}
