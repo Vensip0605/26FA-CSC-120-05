@@ -2,3 +2,5 @@
 {"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-65,"op":"source.context"}
 {"source":"workspace","path":".","doc":1,"seq":2,"ms":-65,"op":"fs.create"}
 {"source":"watcher","doc":1,"seq":3,"ms":74,"op":"fs.create"}
+{"text":"","version":1,"path":"arrays.cpp","snapshot":true,"doc":2,"seq":4,"ms":554906,"op":"snap"}
+{"version":2,"changes":[{"offset":0,"length":0,"text":"i"}],"doc":2,"seq":5,"ms":559146,"op":"edit"}
