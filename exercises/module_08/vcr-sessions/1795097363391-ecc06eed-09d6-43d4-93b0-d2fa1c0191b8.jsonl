@@ -783,3 +783,4 @@
 {"version":2,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":0,"length":0,"text":"#include <iostream>\nusing namespace std;\n\nint main()\n{"}],"doc":3,"seq":782,"ms":4815986,"op":"edit"}
 {"version":3,"changes":[{"offset":54,"length":0,"text":"\n"}],"doc":3,"seq":783,"ms":431964855,"op":"edit"}
 {"doc":3,"seq":784,"ms":431964877,"op":"save"}
+{"version":4,"changes":[{"offset":54,"length":0,"text":"}"}],"doc":3,"seq":785,"ms":433154581,"op":"edit"}
