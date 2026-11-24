@@ -1129,3 +1129,15 @@
 {"executionId":"20ed225e-ef9d-4550-9e4e-ede8603b79ba","terminalId":"0f926164-ccc1-433e-8bd4-0c0ebeaea24b","data":"Month 1 has 31 days.\r\nMonth 2 has 28 days.\r\nMonth 3 has 31 days.\r\nMonth 4 has 30 days.\r\nMonth 5 has 31 days.\r\nMonth 6 has 30 days.\r\nMonth 7 has 31 days.\r\nMonth 8 has 31 days.\r\nMonth 9 has 30 days.\r\nMonth 10 has 31 days.\r\nMonth 11 has 30 days.\r\nMonth 12 has 31 days.\r\n\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":1,"seq":1128,"ms":434637776,"op":"terminal.output"}
 {"executionId":"20ed225e-ef9d-4550-9e4e-ede8603b79ba","terminalId":"0f926164-ccc1-433e-8bd4-0c0ebeaea24b","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_08/months","confidence":2,"exitCode":0,"doc":1,"seq":1129,"ms":434637776,"op":"terminal.end"}
 {"text":"","version":1,"path":"sum.cpp","snapshot":true,"doc":4,"seq":1130,"ms":435682017,"op":"snap"}
+{"version":2,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":0,"length":0,"text":"#include <iostream>\nusing namespace std;\n\nint main()"}],"doc":4,"seq":1131,"ms":435741406,"op":"edit"}
+{"version":3,"changes":[{"offset":52,"length":0,"text":"{}"}],"doc":4,"seq":1132,"ms":435754418,"op":"edit"}
+{"version":4,"changes":[{"offset":53,"length":0,"text":"\n    \n"}],"doc":4,"seq":1133,"ms":435755077,"op":"edit"}
+{"version":5,"changes":[{"offset":58,"length":0,"text":"i"}],"doc":4,"seq":1134,"ms":435756319,"op":"edit"}
+{"version":6,"changes":[{"offset":59,"length":0,"text":"n"}],"doc":4,"seq":1135,"ms":435758033,"op":"edit"}
+{"version":7,"changes":[{"offset":60,"length":0,"text":"t"}],"doc":4,"seq":1136,"ms":435758503,"op":"edit"}
+{"version":8,"changes":[{"offset":61,"length":0,"text":" "}],"doc":4,"seq":1137,"ms":435759591,"op":"edit"}
+{"version":9,"changes":[{"offset":62,"length":0,"text":"s"}],"doc":4,"seq":1138,"ms":435779970,"op":"edit"}
+{"version":10,"changes":[{"offset":63,"length":0,"text":"i"}],"doc":4,"seq":1139,"ms":435780436,"op":"edit"}
+{"version":11,"changes":[{"offset":64,"length":0,"text":"z"}],"doc":4,"seq":1140,"ms":435781569,"op":"edit"}
+{"version":12,"changes":[{"offset":65,"length":0,"text":"e"}],"doc":4,"seq":1141,"ms":435781952,"op":"edit"}
+{"version":13,"changes":[{"offset":66,"length":0,"text":" "}],"doc":4,"seq":1142,"ms":435782625,"op":"edit"}
