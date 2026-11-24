@@ -1109,3 +1109,22 @@
 {"version":323,"changes":[{"offset":243,"length":0,"text":"r"}],"doc":3,"seq":1108,"ms":434594870,"op":"edit"}
 {"version":324,"changes":[{"offset":243,"length":1,"text":""}],"doc":3,"seq":1109,"ms":434596068,"op":"edit"}
 {"version":325,"changes":[{"offset":243,"length":0,"text":"t"}],"doc":3,"seq":1110,"ms":434597137,"op":"edit"}
+{"version":326,"changes":[{"offset":244,"length":0,"text":" "}],"doc":3,"seq":1111,"ms":434598383,"op":"edit"}
+{"version":327,"changes":[{"offset":245,"length":0,"text":"<"}],"doc":3,"seq":1112,"ms":434599406,"op":"edit"}
+{"version":328,"changes":[{"offset":246,"length":0,"text":"<"}],"doc":3,"seq":1113,"ms":434599655,"op":"edit"}
+{"version":329,"changes":[{"offset":247,"length":0,"text":" "}],"doc":3,"seq":1114,"ms":434600104,"op":"edit"}
+{"version":330,"changes":[{"offset":248,"length":0,"text":"e"}],"doc":3,"seq":1115,"ms":434600469,"op":"edit"}
+{"version":331,"changes":[{"offset":249,"length":0,"text":"n"}],"doc":3,"seq":1116,"ms":434601200,"op":"edit"}
+{"version":332,"changes":[{"offset":250,"length":0,"text":"d"}],"doc":3,"seq":1117,"ms":434601848,"op":"edit"}
+{"version":333,"changes":[{"offset":251,"length":0,"text":"l"}],"doc":3,"seq":1118,"ms":434603502,"op":"edit"}
+{"version":334,"changes":[{"offset":252,"length":0,"text":";"}],"doc":3,"seq":1119,"ms":434604380,"op":"edit"}
+{"doc":3,"seq":1120,"ms":434607110,"op":"save"}
+{"version":335,"changes":[{"offset":183,"length":0,"text":" "}],"doc":3,"seq":1121,"ms":434620731,"op":"edit"}
+{"version":336,"changes":[{"offset":199,"length":0,"text":" "}],"doc":3,"seq":1122,"ms":434624664,"op":"edit"}
+{"version":337,"changes":[{"offset":203,"length":0,"text":" "}],"doc":3,"seq":1123,"ms":434625981,"op":"edit"}
+{"version":338,"changes":[{"offset":223,"length":0,"text":" "}],"doc":3,"seq":1124,"ms":434631767,"op":"edit"}
+{"doc":3,"seq":1125,"ms":434637229,"op":"save"}
+{"executionId":"20ed225e-ef9d-4550-9e4e-ede8603b79ba","terminalId":"0f926164-ccc1-433e-8bd4-0c0ebeaea24b","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_08/months","confidence":2,"doc":1,"seq":1126,"ms":434637609,"op":"terminal.start"}
+{"executionId":"20ed225e-ef9d-4550-9e4e-ede8603b79ba","terminalId":"0f926164-ccc1-433e-8bd4-0c0ebeaea24b","data":"\u001b]633;C\u0007","doc":1,"seq":1127,"ms":434637660,"op":"terminal.output"}
+{"executionId":"20ed225e-ef9d-4550-9e4e-ede8603b79ba","terminalId":"0f926164-ccc1-433e-8bd4-0c0ebeaea24b","data":"Month 1 has 31 days.\r\nMonth 2 has 28 days.\r\nMonth 3 has 31 days.\r\nMonth 4 has 30 days.\r\nMonth 5 has 31 days.\r\nMonth 6 has 30 days.\r\nMonth 7 has 31 days.\r\nMonth 8 has 31 days.\r\nMonth 9 has 30 days.\r\nMonth 10 has 31 days.\r\nMonth 11 has 30 days.\r\nMonth 12 has 31 days.\r\n\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":1,"seq":1128,"ms":434637776,"op":"terminal.output"}
+{"executionId":"20ed225e-ef9d-4550-9e4e-ede8603b79ba","terminalId":"0f926164-ccc1-433e-8bd4-0c0ebeaea24b","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_08/months","confidence":2,"exitCode":0,"doc":1,"seq":1129,"ms":434637776,"op":"terminal.end"}
