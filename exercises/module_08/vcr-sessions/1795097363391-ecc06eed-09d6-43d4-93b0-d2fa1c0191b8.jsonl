@@ -781,3 +781,5 @@
 {"executionId":"72e48091-17ac-4288-9b51-164fad117ac3","terminalId":"0bdd903e-81bb-476d-9762-cac5e029821f","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_08/arrays","confidence":2,"exitCode":0,"doc":1,"seq":780,"ms":2080875,"op":"terminal.end"}
 {"text":"","version":1,"path":"months.cpp","snapshot":true,"doc":3,"seq":781,"ms":4801007,"op":"snap"}
 {"version":2,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":0,"length":0,"text":"#include <iostream>\nusing namespace std;\n\nint main()\n{"}],"doc":3,"seq":782,"ms":4815986,"op":"edit"}
+{"version":3,"changes":[{"offset":54,"length":0,"text":"\n"}],"doc":3,"seq":783,"ms":431964855,"op":"edit"}
+{"doc":3,"seq":784,"ms":431964877,"op":"save"}
