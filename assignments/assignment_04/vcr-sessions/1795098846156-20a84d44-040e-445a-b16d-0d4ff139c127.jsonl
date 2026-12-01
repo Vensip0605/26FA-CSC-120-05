@@ -13,3 +13,6 @@
 {"version":3,"changes":[{"offset":1350,"length":32,"text":" "}],"doc":1,"seq":12,"ms":1070217342,"op":"edit"}
 {"version":4,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":1351,"length":0,"text":"int temp = decimal;\n                for (int i = 0; i < 4; i++)\n                {\n                    binary = to_string(temp % 2) + binary;\n                    temp = temp / 2;\n                }\n\n                cout << \"Binary: \" << binary << endl;\n            }"}],"doc":1,"seq":13,"ms":1070232760,"op":"edit"}
 {"version":5,"changes":[{"offset":1632,"length":51,"text":" "}],"doc":1,"seq":14,"ms":1070244744,"op":"edit"}
+{"version":6,"changes":[{"offset":1616,"length":17,"text":""}],"doc":1,"seq":15,"ms":1070418054,"op":"edit"}
+{"version":7,"changes":[{"offset":1615,"length":1,"text":""},{"offset":1350,"length":1,"text":""}],"doc":1,"seq":16,"ms":1070418075,"op":"edit"}
+{"doc":1,"seq":17,"ms":1070418081,"op":"save"}
