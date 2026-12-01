@@ -5,3 +5,4 @@
 {"text":"Hello File!\nHey There\n","version":1,"path":"output.txt","snapshot":true,"doc":2,"seq":4,"ms":2892,"op":"snap"}
 {"text":"#include <iostream>\n#include <fstream>\n#include <string>\nusing namespace std;\n\nint main()\n{\n    cout << \"Enter a number between (1-12): \";\n    int num;\n    cin >> num;\n\n    ofstream fout;\n    string file_name;\n    file_name = std::to_string(num) + \"_times_table.txt\";\n    fout.open(file_name); // Open for writing\n\n    if (!fout)\n    {\n        cout << \"Error opening file!\" << endl;\n        return 1;\n    }\n    for (int i = 1; i <= 12; i++)\n        fout << num << \"x\" << i << \" = \" << (num * i) << \"\\n\";\n    fout.close(); // Always close when done\n}\n","version":1,"snapshot":true,"doc":1,"seq":5,"ms":114689,"op":"snap"}
 {"doc":1,"seq":6,"ms":131947,"op":"close"}
+{"doc":2,"seq":7,"ms":1071074911,"op":"close"}
