@@ -337,3 +337,19 @@
 {"version":287,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":828,"length":0,"text":"else if (choice == 2)\n        {\n            int decimal;\n            cout << \"Enter a decimal number (0-15): \";\n            cin >> decimal;"}],"doc":1,"seq":336,"ms":1070989955,"op":"edit"}
 {"version":288,"changes":[{"offset":967,"length":0,"text":"\n            "}],"doc":1,"seq":337,"ms":1070997955,"op":"edit"}
 {"version":289,"changes":[{"offset":981,"length":0,"text":"        }"},{"offset":968,"length":12,"text":""}],"doc":1,"seq":338,"ms":1071003044,"op":"edit"}
+{"version":290,"changes":[{"offset":546,"length":0,"text":" "}],"doc":1,"seq":339,"ms":1071067175,"op":"edit"}
+{"version":291,"changes":[{"offset":547,"length":0,"text":"\n"}],"doc":1,"seq":340,"ms":1071069143,"op":"edit"}
+{"version":292,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":548,"length":0,"text":"int decimalToBinary(int decimal)"}],"doc":1,"seq":341,"ms":1071071828,"op":"edit"}
+{"version":293,"changes":[{"offset":383,"length":0,"text":" "}],"doc":1,"seq":342,"ms":1071083019,"op":"edit"}
+{"version":294,"changes":[{"offset":383,"length":1,"text":""}],"doc":1,"seq":343,"ms":1071085162,"op":"edit"}
+{"version":295,"changes":[{"offset":382,"length":1,"text":""}],"doc":1,"seq":344,"ms":1071085666,"op":"edit"}
+{"version":296,"changes":[{"offset":381,"length":1,"text":""}],"doc":1,"seq":345,"ms":1071085745,"op":"edit"}
+{"version":297,"changes":[{"offset":380,"length":1,"text":""}],"doc":1,"seq":346,"ms":1071086130,"op":"edit"}
+{"version":298,"changes":[{"offset":379,"length":1,"text":""}],"doc":1,"seq":347,"ms":1071086322,"op":"edit"}
+{"version":299,"changes":[{"offset":378,"length":1,"text":""}],"doc":1,"seq":348,"ms":1071086864,"op":"edit"}
+{"version":300,"changes":[{"offset":377,"length":1,"text":""}],"doc":1,"seq":349,"ms":1071087164,"op":"edit"}
+{"text":"#include <iostream>\n#include <string>\nusing namespace std;\n\nvoid showMenu()\n{\n    cout << \"Base Conversion program\\n\";\n    cout << \"1. Convert Binary to Decimal\\n\";\n    cout << \"2. Convert Decimal to Binary\\n\";\n    cout << \"3. Exit\\n\";\n}\nint getMenuChoice()\n{\n    int choice;\n    cout << \"Enter your choice (1-3): \";\n    cin >> choice;\n    return choice;\n}\nint binaryToDecimal(i binary)\n{\n    int decimal = 0;\n    for (int i = 0; i < binary.length(); i++)\n    {\n        decimal = decimal * 2 + (binary[i] - '0');\n    }\n\n    return decimal;\n} \nint decimalToBinary(int decimal)\n\nint main()\n{\n    showMenu();\n    int choice = getMenuChoice();\n    if (choice == 1)\n    {\n        string binary;\n        cout << \"Enter a binary number: \";\n        cin >> binary;\n        int decimal = binaryToDecimal(binary);\n        cout << \"Decimal: \" << decimal << endl;\n    }\nelse if (choice == 2)\n        {\n            int decimal;\n            cout << \"Enter a decimal number (0-15): \";\n            cin >> decimal;\n\n        }\n}\n\n","version":301,"snapshot":true,"doc":1,"seq":350,"ms":1071088004,"op":"edit"}
+{"version":302,"changes":[{"offset":378,"length":0,"text":"n"}],"doc":1,"seq":351,"ms":1071088295,"op":"edit"}
+{"version":303,"changes":[{"offset":379,"length":0,"text":"t"}],"doc":1,"seq":352,"ms":1071088652,"op":"edit"}
+{"version":304,"changes":[{"offset":577,"length":0,"text":"{}"}],"doc":1,"seq":353,"ms":1071095559,"op":"edit"}
+{"version":305,"changes":[{"offset":578,"length":0,"text":"\n    \n"}],"doc":1,"seq":354,"ms":1071096009,"op":"edit"}
