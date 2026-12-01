@@ -215,3 +215,11 @@
 {"executionId":"93eca57e-55c1-4ddb-9a36-058724472bb3","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"1","doc":2,"seq":214,"ms":1070378356,"op":"terminal.output"}
 {"executionId":"93eca57e-55c1-4ddb-9a36-058724472bb3","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":2,"seq":215,"ms":1070378954,"op":"terminal.output"}
 {"executionId":"93eca57e-55c1-4ddb-9a36-058724472bb3","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_05/baseconverter","confidence":2,"exitCode":0,"doc":2,"seq":216,"ms":1070378954,"op":"terminal.end"}
+{"version":182,"changes":[{"offset":604,"length":1,"text":""}],"doc":1,"seq":217,"ms":1070543508,"op":"edit"}
+{"version":183,"changes":[{"offset":603,"length":1,"text":""}],"doc":1,"seq":218,"ms":1070543792,"op":"edit"}
+{"version":184,"changes":[{"offset":602,"length":1,"text":""}],"doc":1,"seq":219,"ms":1070544078,"op":"edit"}
+{"version":185,"changes":[{"offset":598,"length":4,"text":""}],"doc":1,"seq":220,"ms":1070544597,"op":"edit"}
+{"version":186,"changes":[{"offset":598,"length":0,"text":" "}],"doc":1,"seq":221,"ms":1070545510,"op":"edit"}
+{"version":187,"changes":[{"offset":599,"length":0,"text":" "}],"doc":1,"seq":222,"ms":1070546117,"op":"edit"}
+{"version":188,"changes":[{"offset":600,"length":0,"text":" "}],"doc":1,"seq":223,"ms":1070546370,"op":"edit"}
+{"doc":1,"seq":224,"ms":1070548920,"op":"save"}
