@@ -400,3 +400,9 @@
 {"version":349,"changes":[{"offset":1168,"length":1,"text":""}],"doc":1,"seq":399,"ms":1072047525,"op":"edit"}
 {"version":350,"changes":[{"offset":1167,"length":1,"text":""}],"doc":1,"seq":400,"ms":1072047876,"op":"edit"}
 {"version":351,"changes":[{"offset":1175,"length":0,"text":";"}],"doc":1,"seq":401,"ms":1072054413,"op":"edit"}
+{"version":352,"changes":[{"offset":1176,"length":0,"text":"\n        "}],"doc":1,"seq":402,"ms":1072074171,"op":"edit"}
+{"version":353,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":1185,"length":0,"text":"cout << \"Binary: \" << binary << endl;"}],"doc":1,"seq":403,"ms":1072075361,"op":"edit"}
+{"version":354,"changes":[{"offset":1228,"length":0,"text":"\n    "}],"doc":1,"seq":404,"ms":1072080618,"op":"edit"}
+{"version":355,"changes":[{"offset":1229,"length":4,"text":""}],"doc":1,"seq":405,"ms":1072084365,"op":"edit"}
+{"version":356,"changes":[{"offset":1229,"length":1,"text":""}],"doc":1,"seq":406,"ms":1072084384,"op":"edit"}
+{"doc":1,"seq":407,"ms":1072084395,"op":"save"}
