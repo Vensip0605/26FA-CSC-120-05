@@ -108,3 +108,16 @@
 {"executionId":"f0fbe5ea-0570-4841-92f3-e15aa631a509","doc":1,"seq":107,"ms":434537151,"op":"task.end"}
 {"executionId":"f0518a2d-80e0-4c37-9af0-300fd44a3ba2","name":"C/C++: g++ build and debug active file","type":"cppdbg","noDebug":true,"doc":1,"seq":108,"ms":434537155,"op":"debug.start"}
 {"executionId":"f0518a2d-80e0-4c37-9af0-300fd44a3ba2","doc":1,"seq":109,"ms":434537361,"op":"debug.end"}
+{"executionId":"1400dd42-3ea2-4c08-980a-9017d7ea1398","name":"C/C++: g++ build active file","type":"cppbuild","doc":1,"seq":110,"ms":1040816238,"op":"task.start"}
+{"executionId":"1400dd42-3ea2-4c08-980a-9017d7ea1398","processId":-1,"doc":1,"seq":111,"ms":1040816250,"op":"task.processStart"}
+{"executionId":"1400dd42-3ea2-4c08-980a-9017d7ea1398","exitCode":-1,"doc":1,"seq":112,"ms":1040816818,"op":"task.processEnd"}
+{"executionId":"1400dd42-3ea2-4c08-980a-9017d7ea1398","doc":1,"seq":113,"ms":1040816819,"op":"task.end"}
+{"executionId":"d3a85e40-7f8a-44ec-bed0-9395aa90b37b","name":"C/C++: g++ build active file","type":"cppbuild","doc":1,"seq":114,"ms":1040828793,"op":"task.start"}
+{"executionId":"d3a85e40-7f8a-44ec-bed0-9395aa90b37b","processId":-1,"doc":1,"seq":115,"ms":1040828809,"op":"task.processStart"}
+{"executionId":"d3a85e40-7f8a-44ec-bed0-9395aa90b37b","exitCode":-1,"doc":1,"seq":116,"ms":1040829074,"op":"task.processEnd"}
+{"executionId":"d3a85e40-7f8a-44ec-bed0-9395aa90b37b","doc":1,"seq":117,"ms":1040829076,"op":"task.end"}
+{"executionId":"db228966-2aba-4071-b8e0-134ddb824afa","name":"C/C++: g++ build active file","type":"cppbuild","doc":1,"seq":118,"ms":1040839456,"op":"task.start"}
+{"executionId":"db228966-2aba-4071-b8e0-134ddb824afa","processId":-1,"doc":1,"seq":119,"ms":1040839471,"op":"task.processStart"}
+{"executionId":"db228966-2aba-4071-b8e0-134ddb824afa","exitCode":0,"doc":1,"seq":120,"ms":1040840213,"op":"task.processEnd"}
+{"executionId":"db228966-2aba-4071-b8e0-134ddb824afa","doc":1,"seq":121,"ms":1040840215,"op":"task.end"}
+{"executionId":"2cab8f56-70d0-46bc-b8a6-c735b44690f0","name":"C/C++: g++ build and debug active file","type":"cppdbg","noDebug":true,"doc":1,"seq":122,"ms":1040840221,"op":"debug.start"}

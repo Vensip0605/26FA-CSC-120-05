@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_08/exam.dSYM/Contents/Resources/Relocations/aarch64/exam.yml","startedAt":"2026-12-01T15:18:25.200Z","attemptId":"85d4c4d1-bd90-4fab-a63e-fc5e0d4e4b18","segmentId":"5397af97-e325-4884-b710-b966011b2360","sourceWindowId":"0bd51735-f6eb-4245-b6f5-9c42f1a6ed79","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-1043,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-1043,"op":"fs.create"}
