@@ -1143,3 +1143,36 @@
 {"version":13,"changes":[{"offset":66,"length":0,"text":" "}],"doc":4,"seq":1142,"ms":435782625,"op":"edit"}
 {"text":"","version":1,"path":"exam.cpp","snapshot":true,"doc":5,"seq":1143,"ms":1040720440,"op":"snap"}
 {"version":2,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":0,"length":0,"text":"#include <iostream>\nusing namespace std;\n\nint main()"}],"doc":5,"seq":1144,"ms":1040756622,"op":"edit"}
+{"version":3,"changes":[{"offset":52,"length":0,"text":"{}"}],"doc":5,"seq":1145,"ms":1040790691,"op":"edit"}
+{"version":4,"changes":[{"offset":53,"length":0,"text":"\n    \n"}],"doc":5,"seq":1146,"ms":1040791086,"op":"edit"}
+{"version":5,"changes":[{"offset":58,"length":0,"text":"i"}],"doc":5,"seq":1147,"ms":1040818373,"op":"edit"}
+{"version":6,"changes":[{"offset":59,"length":0,"text":"n"}],"doc":5,"seq":1148,"ms":1040818707,"op":"edit"}
+{"version":7,"changes":[{"offset":60,"length":0,"text":"t"}],"doc":5,"seq":1149,"ms":1040818999,"op":"edit"}
+{"version":8,"changes":[{"offset":61,"length":0,"text":" "}],"doc":5,"seq":1150,"ms":1040819963,"op":"edit"}
+{"version":9,"changes":[{"offset":62,"length":0,"text":"s"}],"doc":5,"seq":1151,"ms":1040820518,"op":"edit"}
+{"version":10,"changes":[{"offset":63,"length":0,"text":"c"}],"doc":5,"seq":1152,"ms":1040820922,"op":"edit"}
+{"version":11,"changes":[{"offset":64,"length":0,"text":"o"}],"doc":5,"seq":1153,"ms":1040821181,"op":"edit"}
+{"version":12,"changes":[{"offset":65,"length":0,"text":"r"}],"doc":5,"seq":1154,"ms":1040821780,"op":"edit"}
+{"version":13,"changes":[{"offset":66,"length":0,"text":"e"}],"doc":5,"seq":1155,"ms":1040822033,"op":"edit"}
+{"version":14,"changes":[{"offset":67,"length":0,"text":";"}],"doc":5,"seq":1156,"ms":1040823513,"op":"edit"}
+{"version":15,"changes":[{"offset":68,"length":0,"text":"\n    "}],"doc":5,"seq":1157,"ms":1040823825,"op":"edit"}
+{"version":16,"changes":[{"offset":73,"length":0,"text":"c"}],"doc":5,"seq":1158,"ms":1040830886,"op":"edit"}
+{"version":17,"changes":[{"offset":74,"length":0,"text":"o"}],"doc":5,"seq":1159,"ms":1040831119,"op":"edit"}
+{"version":18,"changes":[{"offset":75,"length":0,"text":"u"}],"doc":5,"seq":1160,"ms":1040831621,"op":"edit"}
+{"version":19,"changes":[{"offset":76,"length":0,"text":"t"}],"doc":5,"seq":1161,"ms":1040831930,"op":"edit"}
+{"version":20,"changes":[{"offset":77,"length":0,"text":" "}],"doc":5,"seq":1162,"ms":1040832429,"op":"edit"}
+{"version":21,"changes":[{"offset":78,"length":0,"text":"<"}],"doc":5,"seq":1163,"ms":1040833232,"op":"edit"}
+{"version":22,"changes":[{"offset":79,"length":0,"text":"<"}],"doc":5,"seq":1164,"ms":1040833445,"op":"edit"}
+{"version":23,"changes":[{"offset":80,"length":0,"text":" "}],"doc":5,"seq":1165,"ms":1040833881,"op":"edit"}
+{"version":24,"changes":[{"offset":81,"length":0,"text":"\"\""}],"doc":5,"seq":1166,"ms":1040835513,"op":"edit"}
+{"version":25,"changes":[{"offset":82,"length":0,"text":"e"}],"doc":5,"seq":1167,"ms":1040837455,"op":"edit"}
+{"version":26,"changes":[{"offset":83,"length":0,"text":"n"}],"doc":5,"seq":1168,"ms":1040837771,"op":"edit"}
+{"version":27,"changes":[{"offset":84,"length":0,"text":"t"}],"doc":5,"seq":1169,"ms":1040838233,"op":"edit"}
+{"version":28,"changes":[{"offset":85,"length":0,"text":"e"}],"doc":5,"seq":1170,"ms":1040838488,"op":"edit"}
+{"version":29,"changes":[{"offset":86,"length":0,"text":"r"}],"doc":5,"seq":1171,"ms":1040838817,"op":"edit"}
+{"version":30,"changes":[{"offset":86,"length":1,"text":""}],"doc":5,"seq":1172,"ms":1040840215,"op":"edit"}
+{"version":31,"changes":[{"offset":85,"length":1,"text":""}],"doc":5,"seq":1173,"ms":1040840971,"op":"edit"}
+{"version":32,"changes":[{"offset":84,"length":1,"text":""}],"doc":5,"seq":1174,"ms":1040841264,"op":"edit"}
+{"version":33,"changes":[{"offset":83,"length":1,"text":""}],"doc":5,"seq":1175,"ms":1040841523,"op":"edit"}
+{"version":34,"changes":[{"offset":82,"length":1,"text":""}],"doc":5,"seq":1176,"ms":1040841956,"op":"edit"}
+{"version":35,"changes":[{"offset":82,"length":0,"text":"E"}],"doc":5,"seq":1177,"ms":1040842814,"op":"edit"}
