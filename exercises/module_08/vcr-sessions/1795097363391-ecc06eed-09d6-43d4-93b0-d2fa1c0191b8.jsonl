@@ -1141,3 +1141,4 @@
 {"version":11,"changes":[{"offset":64,"length":0,"text":"z"}],"doc":4,"seq":1140,"ms":435781569,"op":"edit"}
 {"version":12,"changes":[{"offset":65,"length":0,"text":"e"}],"doc":4,"seq":1141,"ms":435781952,"op":"edit"}
 {"version":13,"changes":[{"offset":66,"length":0,"text":" "}],"doc":4,"seq":1142,"ms":435782625,"op":"edit"}
+{"text":"","version":1,"path":"exam.cpp","snapshot":true,"doc":5,"seq":1143,"ms":1040720440,"op":"snap"}
