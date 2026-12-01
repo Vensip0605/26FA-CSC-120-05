@@ -1627,3 +1627,41 @@
 {"version":465,"changes":[{"offset":98,"length":0,"text":" "}],"doc":5,"seq":1626,"ms":1041979912,"op":"edit"}
 {"version":466,"changes":[{"offset":99,"length":0,"text":"i"}],"doc":5,"seq":1627,"ms":1041980436,"op":"edit"}
 {"version":467,"changes":[{"offset":100,"length":0,"text":" "}],"doc":5,"seq":1628,"ms":1041982829,"op":"edit"}
+{"version":468,"changes":[{"offset":101,"length":0,"text":"<"}],"doc":5,"seq":1629,"ms":1041983650,"op":"edit"}
+{"version":469,"changes":[{"offset":102,"length":0,"text":" "}],"doc":5,"seq":1630,"ms":1041984169,"op":"edit"}
+{"version":470,"changes":[{"offset":103,"length":0,"text":"s"}],"doc":5,"seq":1631,"ms":1041985830,"op":"edit"}
+{"version":471,"changes":[{"offset":104,"length":0,"text":"i"}],"doc":5,"seq":1632,"ms":1041986305,"op":"edit"}
+{"version":472,"changes":[{"offset":105,"length":0,"text":"z"}],"doc":5,"seq":1633,"ms":1041986980,"op":"edit"}
+{"version":473,"changes":[{"offset":106,"length":0,"text":"e"}],"doc":5,"seq":1634,"ms":1041987286,"op":"edit"}
+{"version":474,"changes":[{"offset":107,"length":0,"text":";"}],"doc":5,"seq":1635,"ms":1041992044,"op":"edit"}
+{"version":475,"changes":[{"offset":108,"length":0,"text":" "}],"doc":5,"seq":1636,"ms":1041992382,"op":"edit"}
+{"version":476,"changes":[{"offset":109,"length":0,"text":"i"}],"doc":5,"seq":1637,"ms":1041992813,"op":"edit"}
+{"version":477,"changes":[{"offset":110,"length":0,"text":"+"}],"doc":5,"seq":1638,"ms":1041993838,"op":"edit"}
+{"version":478,"changes":[{"offset":111,"length":0,"text":"+"}],"doc":5,"seq":1639,"ms":1041994126,"op":"edit"}
+{"version":479,"changes":[{"offset":113,"length":0,"text":"{}"}],"doc":5,"seq":1640,"ms":1042015140,"op":"edit"}
+{"version":480,"changes":[{"offset":114,"length":0,"text":"\n        \n    "}],"doc":5,"seq":1641,"ms":1042015500,"op":"edit"}
+{"version":481,"changes":[{"offset":123,"length":0,"text":"c"}],"doc":5,"seq":1642,"ms":1042017546,"op":"edit"}
+{"version":482,"changes":[{"offset":124,"length":0,"text":"o"}],"doc":5,"seq":1643,"ms":1042018014,"op":"edit"}
+{"version":483,"changes":[{"offset":125,"length":0,"text":"u"}],"doc":5,"seq":1644,"ms":1042018314,"op":"edit"}
+{"version":484,"changes":[{"offset":126,"length":0,"text":"t"}],"doc":5,"seq":1645,"ms":1042018619,"op":"edit"}
+{"version":485,"changes":[{"offset":127,"length":0,"text":" "}],"doc":5,"seq":1646,"ms":1042019415,"op":"edit"}
+{"version":486,"changes":[{"offset":128,"length":0,"text":"<"}],"doc":5,"seq":1647,"ms":1042020471,"op":"edit"}
+{"version":487,"changes":[{"offset":129,"length":0,"text":"<"}],"doc":5,"seq":1648,"ms":1042020682,"op":"edit"}
+{"version":488,"changes":[{"offset":130,"length":0,"text":" "}],"doc":5,"seq":1649,"ms":1042021140,"op":"edit"}
+{"version":489,"changes":[{"offset":131,"length":0,"text":"\"\""}],"doc":5,"seq":1650,"ms":1042021900,"op":"edit"}
+{"version":490,"changes":[{"offset":132,"length":0,"text":"s"}],"doc":5,"seq":1651,"ms":1042022881,"op":"edit"}
+{"version":491,"changes":[{"offset":133,"length":0,"text":"c"}],"doc":5,"seq":1652,"ms":1042023394,"op":"edit"}
+{"version":492,"changes":[{"offset":134,"length":0,"text":"o"}],"doc":5,"seq":1653,"ms":1042023798,"op":"edit"}
+{"version":493,"changes":[{"offset":135,"length":0,"text":"r"}],"doc":5,"seq":1654,"ms":1042024481,"op":"edit"}
+{"version":494,"changes":[{"offset":136,"length":0,"text":"e"}],"doc":5,"seq":1655,"ms":1042024718,"op":"edit"}
+{"version":495,"changes":[{"offset":137,"length":0,"text":" "}],"doc":5,"seq":1656,"ms":1042027329,"op":"edit"}
+{"version":496,"changes":[{"offset":139,"length":0,"text":" "}],"doc":5,"seq":1657,"ms":1042030092,"op":"edit"}
+{"version":497,"changes":[{"offset":140,"length":0,"text":"<"}],"doc":5,"seq":1658,"ms":1042031266,"op":"edit"}
+{"version":498,"changes":[{"offset":141,"length":0,"text":"<"}],"doc":5,"seq":1659,"ms":1042031495,"op":"edit"}
+{"version":499,"changes":[{"offset":142,"length":0,"text":" "}],"doc":5,"seq":1660,"ms":1042031862,"op":"edit"}
+{"version":500,"changes":[{"offset":143,"length":0,"text":"()"}],"doc":5,"seq":1661,"ms":1042034590,"op":"edit"}
+{"text":"#include <iostream>\nusing namespace std;\n\nvoid inputscore(int arr[],int size){\n    for (int i = 0; i < size; i++){\n        cout << \"score \" << (i)\n    }\n}\nint main()\n{\n    int numscore = 0;\n    cout << \"how many scores (upto 20) \";\n    cin >> numscore;\n    if (numscore < 1 || numscore > 20){\n        cout << \"please read instructions carefully.\\n\";\n        return 0;\n    }\n    int scores [20];\n    for (int i = 0;i< numscores ; i++){\n        cout << \"score\"<< (i + i)<<\n    }\n}\n","version":501,"snapshot":true,"doc":5,"seq":1662,"ms":1042036808,"op":"edit"}
+{"version":502,"changes":[{"offset":145,"length":0,"text":" "}],"doc":5,"seq":1663,"ms":1042037215,"op":"edit"}
+{"version":503,"changes":[{"offset":146,"length":0,"text":"+"}],"doc":5,"seq":1664,"ms":1042039206,"op":"edit"}
+{"version":504,"changes":[{"offset":147,"length":0,"text":" "}],"doc":5,"seq":1665,"ms":1042039811,"op":"edit"}
+{"version":505,"changes":[{"offset":148,"length":0,"text":"1"}],"doc":5,"seq":1666,"ms":1042041762,"op":"edit"}
