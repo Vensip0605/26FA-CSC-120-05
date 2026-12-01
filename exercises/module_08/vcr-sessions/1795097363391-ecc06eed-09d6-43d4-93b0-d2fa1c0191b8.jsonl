@@ -1432,3 +1432,37 @@
 {"version":270,"changes":[{"offset":206,"length":0,"text":"a"}],"doc":5,"seq":1431,"ms":1041320342,"op":"edit"}
 {"version":271,"changes":[{"offset":207,"length":0,"text":"d"}],"doc":5,"seq":1432,"ms":1041320712,"op":"edit"}
 {"version":272,"changes":[{"offset":208,"length":0,"text":"e"}],"doc":5,"seq":1433,"ms":1041321046,"op":"edit"}
+{"version":273,"changes":[{"offset":208,"length":1,"text":""}],"doc":5,"seq":1434,"ms":1041322926,"op":"edit"}
+{"version":274,"changes":[{"offset":208,"length":0,"text":" "}],"doc":5,"seq":1435,"ms":1041323454,"op":"edit"}
+{"version":275,"changes":[{"offset":209,"length":0,"text":"i"}],"doc":5,"seq":1436,"ms":1041336614,"op":"edit"}
+{"version":276,"changes":[{"offset":210,"length":0,"text":"n"}],"doc":5,"seq":1437,"ms":1041336914,"op":"edit"}
+{"version":277,"changes":[{"offset":211,"length":0,"text":"d"}],"doc":5,"seq":1438,"ms":1041339801,"op":"edit"}
+{"version":278,"changes":[{"offset":211,"length":1,"text":""}],"doc":5,"seq":1439,"ms":1041340324,"op":"edit"}
+{"version":279,"changes":[{"offset":211,"length":0,"text":"s"}],"doc":5,"seq":1440,"ms":1041340572,"op":"edit"}
+{"version":280,"changes":[{"offset":212,"length":0,"text":"t"}],"doc":5,"seq":1441,"ms":1041341270,"op":"edit"}
+{"version":281,"changes":[{"offset":213,"length":0,"text":"r"}],"doc":5,"seq":1442,"ms":1041343759,"op":"edit"}
+{"version":282,"changes":[{"offset":214,"length":0,"text":"u"}],"doc":5,"seq":1443,"ms":1041344182,"op":"edit"}
+{"version":283,"changes":[{"offset":215,"length":0,"text":"c"}],"doc":5,"seq":1444,"ms":1041346030,"op":"edit"}
+{"version":284,"changes":[{"offset":216,"length":0,"text":"t"}],"doc":5,"seq":1445,"ms":1041346414,"op":"edit"}
+{"version":285,"changes":[{"offset":217,"length":0,"text":"i"}],"doc":5,"seq":1446,"ms":1041350022,"op":"edit"}
+{"version":286,"changes":[{"offset":218,"length":0,"text":"o"}],"doc":5,"seq":1447,"ms":1041350300,"op":"edit"}
+{"version":287,"changes":[{"offset":219,"length":0,"text":"n"}],"doc":5,"seq":1448,"ms":1041350626,"op":"edit"}
+{"version":288,"changes":[{"offset":220,"length":0,"text":"s"}],"doc":5,"seq":1449,"ms":1041351092,"op":"edit"}
+{"version":289,"changes":[{"offset":221,"length":0,"text":"c"}],"doc":5,"seq":1450,"ms":1041352339,"op":"edit"}
+{"version":290,"changes":[{"offset":222,"length":0,"text":"c"}],"doc":5,"seq":1451,"ms":1041352935,"op":"edit"}
+{"version":291,"changes":[{"offset":222,"length":1,"text":""}],"doc":5,"seq":1452,"ms":1041354315,"op":"edit"}
+{"version":292,"changes":[{"offset":221,"length":1,"text":""}],"doc":5,"seq":1453,"ms":1041355047,"op":"edit"}
+{"version":293,"changes":[{"offset":221,"length":0,"text":" "}],"doc":5,"seq":1454,"ms":1041355457,"op":"edit"}
+{"version":294,"changes":[{"offset":222,"length":0,"text":"c"}],"doc":5,"seq":1455,"ms":1041356172,"op":"edit"}
+{"version":295,"changes":[{"offset":223,"length":0,"text":"a"}],"doc":5,"seq":1456,"ms":1041356453,"op":"edit"}
+{"version":296,"changes":[{"offset":224,"length":0,"text":"r"}],"doc":5,"seq":1457,"ms":1041356888,"op":"edit"}
+{"version":297,"changes":[{"offset":225,"length":0,"text":"e"}],"doc":5,"seq":1458,"ms":1041359004,"op":"edit"}
+{"version":298,"changes":[{"offset":226,"length":0,"text":" "}],"doc":5,"seq":1459,"ms":1041359533,"op":"edit"}
+{"version":299,"changes":[{"offset":226,"length":1,"text":""}],"doc":5,"seq":1460,"ms":1041360522,"op":"edit"}
+{"version":300,"changes":[{"offset":226,"length":0,"text":"d"}],"doc":5,"seq":1461,"ms":1041361174,"op":"edit"}
+{"text":"#include <iostream>\nusing namespace std;\n\nint main()\n{\n    int numscore = 0;\n    cout << \"how many scores (upto 20) \";\n    cin >> numscore;\n    if (numscore < 1 || numscore > 20){\n        cout << \"please read instructions care\"\n    }\n}\n","version":301,"snapshot":true,"doc":5,"seq":1462,"ms":1041361657,"op":"edit"}
+{"version":302,"changes":[{"offset":226,"length":0,"text":"f"}],"doc":5,"seq":1463,"ms":1041362040,"op":"edit"}
+{"version":303,"changes":[{"offset":227,"length":0,"text":"u"}],"doc":5,"seq":1464,"ms":1041362741,"op":"edit"}
+{"version":304,"changes":[{"offset":228,"length":0,"text":"l"}],"doc":5,"seq":1465,"ms":1041363119,"op":"edit"}
+{"version":305,"changes":[{"offset":229,"length":0,"text":"l"}],"doc":5,"seq":1466,"ms":1041363376,"op":"edit"}
+{"version":306,"changes":[{"offset":230,"length":0,"text":"y"}],"doc":5,"seq":1467,"ms":1041373356,"op":"edit"}
