@@ -331,3 +331,9 @@
 {"executionId":"61fb1083-d21f-4b2f-be95-da73364fc287","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"1","doc":2,"seq":330,"ms":1070848852,"op":"terminal.output"}
 {"executionId":"61fb1083-d21f-4b2f-be95-da73364fc287","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"\r\nDecimal: 13\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":2,"seq":331,"ms":1070849524,"op":"terminal.output"}
 {"executionId":"61fb1083-d21f-4b2f-be95-da73364fc287","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_05/baseconverter","confidence":2,"exitCode":0,"doc":2,"seq":332,"ms":1070849524,"op":"terminal.end"}
+{"version":284,"changes":[{"offset":829,"length":0,"text":"\n"}],"doc":1,"seq":333,"ms":1070979626,"op":"edit"}
+{"version":285,"changes":[{"offset":828,"length":0,"text":"\n"}],"doc":1,"seq":334,"ms":1070985464,"op":"edit"}
+{"version":286,"changes":[{"offset":829,"length":0,"text":"\n"}],"doc":1,"seq":335,"ms":1070986103,"op":"edit"}
+{"version":287,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":828,"length":0,"text":"else if (choice == 2)\n        {\n            int decimal;\n            cout << \"Enter a decimal number (0-15): \";\n            cin >> decimal;"}],"doc":1,"seq":336,"ms":1070989955,"op":"edit"}
+{"version":288,"changes":[{"offset":967,"length":0,"text":"\n            "}],"doc":1,"seq":337,"ms":1070997955,"op":"edit"}
+{"version":289,"changes":[{"offset":981,"length":0,"text":"        }"},{"offset":968,"length":12,"text":""}],"doc":1,"seq":338,"ms":1071003044,"op":"edit"}
