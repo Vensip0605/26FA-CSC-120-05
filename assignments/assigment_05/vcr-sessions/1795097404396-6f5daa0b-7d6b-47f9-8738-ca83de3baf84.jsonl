@@ -175,3 +175,40 @@
 {"version":160,"changes":[{"offset":615,"length":0,"text":"a"}],"doc":1,"seq":174,"ms":1070273379,"op":"edit"}
 {"version":161,"changes":[{"offset":616,"length":0,"text":"l"}],"doc":1,"seq":175,"ms":1070273978,"op":"edit"}
 {"version":162,"changes":[{"offset":551,"length":41,"text":" "}],"doc":1,"seq":176,"ms":1070282837,"op":"edit"}
+{"version":163,"changes":[{"offset":659,"length":1,"text":""}],"doc":1,"seq":177,"ms":1070323623,"op":"edit"}
+{"version":164,"changes":[{"offset":658,"length":1,"text":""}],"doc":1,"seq":178,"ms":1070323832,"op":"edit"}
+{"version":165,"changes":[{"offset":657,"length":1,"text":""}],"doc":1,"seq":179,"ms":1070324100,"op":"edit"}
+{"version":166,"changes":[{"offset":656,"length":1,"text":""}],"doc":1,"seq":180,"ms":1070324644,"op":"edit"}
+{"version":167,"changes":[{"offset":656,"length":0,"text":" "}],"doc":1,"seq":181,"ms":1070325713,"op":"edit"}
+{"version":168,"changes":[{"offset":657,"length":0,"text":"s"}],"doc":1,"seq":182,"ms":1070326166,"op":"edit"}
+{"version":169,"changes":[{"offset":658,"length":0,"text":"t"}],"doc":1,"seq":183,"ms":1070327068,"op":"edit"}
+{"version":170,"changes":[{"offset":659,"length":0,"text":"r"}],"doc":1,"seq":184,"ms":1070327353,"op":"edit"}
+{"version":171,"changes":[{"offset":660,"length":0,"text":"i"}],"doc":1,"seq":185,"ms":1070327803,"op":"edit"}
+{"version":172,"changes":[{"offset":661,"length":0,"text":"n"}],"doc":1,"seq":186,"ms":1070328155,"op":"edit"}
+{"version":173,"changes":[{"offset":662,"length":0,"text":"g"}],"doc":1,"seq":187,"ms":1070328451,"op":"edit"}
+{"version":174,"changes":[{"offset":663,"length":0,"text":" "}],"doc":1,"seq":188,"ms":1070328774,"op":"edit"}
+{"version":175,"changes":[{"offset":544,"length":8,"text":""}],"doc":1,"seq":189,"ms":1070330555,"op":"edit"}
+{"version":176,"changes":[{"offset":648,"length":1,"text":""},{"offset":551,"length":4,"text":""},{"offset":544,"length":5,"text":""},{"offset":538,"length":4,"text":""},{"offset":490,"length":1,"text":""},{"offset":479,"length":3,"text":""},{"offset":473,"length":4,"text":""},{"offset":419,"length":4,"text":""},{"offset":398,"length":4,"text":""}],"doc":1,"seq":190,"ms":1070330574,"op":"edit"}
+{"doc":1,"seq":191,"ms":1070330583,"op":"save"}
+{"version":177,"changes":[{"offset":524,"length":1,"text":""}],"doc":1,"seq":192,"ms":1070346789,"op":"edit"}
+{"version":178,"changes":[{"offset":525,"length":0,"text":"    "}],"doc":1,"seq":193,"ms":1070349235,"op":"edit"}
+{"doc":1,"seq":194,"ms":1070349244,"op":"save"}
+{"executionId":"47bb4ac2-6651-4b0c-923d-b979b5d8b195","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_05/baseconverter","confidence":2,"path":".","doc":2,"seq":195,"ms":1070350244,"op":"terminal.start"}
+{"executionId":"47bb4ac2-6651-4b0c-923d-b979b5d8b195","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"\u001b]633;C\u0007","doc":2,"seq":196,"ms":1070350295,"op":"terminal.output"}
+{"executionId":"47bb4ac2-6651-4b0c-923d-b979b5d8b195","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"Base Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Exit\r\nEnter your choice (1-3): ","doc":2,"seq":197,"ms":1070350680,"op":"terminal.output"}
+{"executionId":"47bb4ac2-6651-4b0c-923d-b979b5d8b195","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"8","doc":2,"seq":198,"ms":1070354042,"op":"terminal.output"}
+{"executionId":"47bb4ac2-6651-4b0c-923d-b979b5d8b195","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"\b \b","doc":2,"seq":199,"ms":1070354991,"op":"terminal.output"}
+{"executionId":"47bb4ac2-6651-4b0c-923d-b979b5d8b195","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"2","doc":2,"seq":200,"ms":1070357821,"op":"terminal.output"}
+{"executionId":"47bb4ac2-6651-4b0c-923d-b979b5d8b195","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"\b \b","doc":2,"seq":201,"ms":1070358841,"op":"terminal.output"}
+{"executionId":"47bb4ac2-6651-4b0c-923d-b979b5d8b195","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"1","doc":2,"seq":202,"ms":1070359617,"op":"terminal.output"}
+{"executionId":"47bb4ac2-6651-4b0c-923d-b979b5d8b195","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":2,"seq":203,"ms":1070360552,"op":"terminal.output"}
+{"executionId":"47bb4ac2-6651-4b0c-923d-b979b5d8b195","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_05/baseconverter","confidence":2,"exitCode":0,"doc":2,"seq":204,"ms":1070360553,"op":"terminal.end"}
+{"version":179,"changes":[{"offset":641,"length":10,"text":" "}],"doc":1,"seq":205,"ms":1070370755,"op":"edit"}
+{"version":180,"changes":[{"offset":638,"length":4,"text":""}],"doc":1,"seq":206,"ms":1070373289,"op":"edit"}
+{"version":181,"changes":[{"offset":638,"length":1,"text":""}],"doc":1,"seq":207,"ms":1070373308,"op":"edit"}
+{"doc":1,"seq":208,"ms":1070373315,"op":"save"}
+{"executionId":"93eca57e-55c1-4ddb-9a36-058724472bb3","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_05/baseconverter","confidence":2,"doc":2,"seq":209,"ms":1070374178,"op":"terminal.start"}
+{"executionId":"93eca57e-55c1-4ddb-9a36-058724472bb3","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"\u001b]633;C\u0007","doc":2,"seq":210,"ms":1070374229,"op":"terminal.output"}
+{"executionId":"93eca57e-55c1-4ddb-9a36-058724472bb3","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"Base Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Exit\r\nEnter your choice (1-3): ","doc":2,"seq":211,"ms":1070374475,"op":"terminal.output"}
+{"executionId":"93eca57e-55c1-4ddb-9a36-058724472bb3","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"`","doc":2,"seq":212,"ms":1070376170,"op":"terminal.output"}
+{"executionId":"93eca57e-55c1-4ddb-9a36-058724472bb3","terminalId":"de709309-806b-4773-ba51-4abb8ac7bf9e","data":"\b \b","doc":2,"seq":213,"ms":1070377369,"op":"terminal.output"}
