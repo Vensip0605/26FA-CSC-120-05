@@ -444,3 +444,6 @@
 {"version":392,"changes":[{"offset":738,"length":0,"text":"y"}],"doc":1,"seq":443,"ms":1072372712,"op":"edit"}
 {"version":393,"changes":[{"offset":739,"length":0,"text":";"}],"doc":1,"seq":444,"ms":1072374947,"op":"edit"}
 {"doc":1,"seq":445,"ms":1072405913,"op":"save"}
+{"version":394,"changes":[{"offset":581,"length":0,"text":"\n    "}],"doc":1,"seq":446,"ms":1072564773,"op":"edit"}
+{"version":395,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":586,"length":0,"text":"string binary = \" \";"}],"doc":1,"seq":447,"ms":1072566276,"op":"edit"}
+{"doc":1,"seq":448,"ms":1072569803,"op":"save"}
