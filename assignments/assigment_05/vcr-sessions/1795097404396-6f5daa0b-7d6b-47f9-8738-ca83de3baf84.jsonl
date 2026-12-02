@@ -447,3 +447,13 @@
 {"version":394,"changes":[{"offset":581,"length":0,"text":"\n    "}],"doc":1,"seq":446,"ms":1072564773,"op":"edit"}
 {"version":395,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":586,"length":0,"text":"string binary = \" \";"}],"doc":1,"seq":447,"ms":1072566276,"op":"edit"}
 {"doc":1,"seq":448,"ms":1072569803,"op":"save"}
+{"version":396,"changes":[{"offset":569,"length":1,"text":""}],"doc":1,"seq":449,"ms":1073060905,"op":"edit"}
+{"version":397,"changes":[{"offset":568,"length":1,"text":""}],"doc":1,"seq":450,"ms":1073061405,"op":"edit"}
+{"version":398,"changes":[{"offset":567,"length":1,"text":""}],"doc":1,"seq":451,"ms":1073061495,"op":"edit"}
+{"version":399,"changes":[{"offset":567,"length":0,"text":"s"}],"doc":1,"seq":452,"ms":1073063048,"op":"edit"}
+{"version":400,"changes":[{"offset":568,"length":0,"text":"t"}],"doc":1,"seq":453,"ms":1073063906,"op":"edit"}
+{"text":"#include <iostream>\n#include <string>\nusing namespace std;\n\nvoid showMenu()\n{\n    cout << \"Base Conversion program\\n\";\n    cout << \"1. Convert Binary to Decimal\\n\";\n    cout << \"2. Convert Decimal to Binary\\n\";\n    cout << \"3. Exit\\n\";\n}\nint getMenuChoice()\n{\n    int choice;\n    cout << \"Enter your choice (1-3): \";\n    cin >> choice;\n    return choice;\n}\nint binaryToDecimal(string binary)\n{\n    int decimal = 0;\n    for (int i = 0; i < binary.length(); i++)\n    {\n        decimal = decimal * 2 + (binary[i] - '0');\n    }\n\n    return decimal;\n}\nint decimalToBinary(str decimal)\n{\n    string binary = \" \";\n    int temp = decimal;\n    for (int i = 0; i < 4; i++)\n    {\n        binary = to_string(temp % 2) + binary;\n        temp = temp / 2;\n    }\n    return binary;\n}\n\nint main()\n{\n    showMenu();\n    int choice = getMenuChoice();\n    if (choice == 1)\n    {\n        string binary;\n        cout << \"Enter a binary number: \";\n        cin >> binary;\n        int decimal = binaryToDecimal(binary);\n        cout << \"Decimal: \" << decimal << endl;\n    }\n    else if (choice == 2)\n    {\n        int decimal;\n        cout << \"Enter a decimal number (0-15): \";\n        cin >> decimal;\n        string binary = decimalToBinary(decimal);\n        cout << \"Binary: \" << binary << endl;\n    }\n}\n","version":401,"snapshot":true,"doc":1,"seq":454,"ms":1073064429,"op":"edit"}
+{"version":402,"changes":[{"offset":570,"length":0,"text":"i"}],"doc":1,"seq":455,"ms":1073065200,"op":"edit"}
+{"version":403,"changes":[{"offset":571,"length":0,"text":"n"}],"doc":1,"seq":456,"ms":1073065637,"op":"edit"}
+{"version":404,"changes":[{"offset":572,"length":0,"text":"g"}],"doc":1,"seq":457,"ms":1073066230,"op":"edit"}
+{"doc":1,"seq":458,"ms":1073073489,"op":"save"}
