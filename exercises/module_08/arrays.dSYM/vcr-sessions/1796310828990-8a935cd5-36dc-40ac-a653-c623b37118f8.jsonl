@@ -1,0 +1,9 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_08/arrays.dSYM","startedAt":"2026-12-03T15:13:48.990Z","attemptId":"060958d4-c80a-44d1-a4c5-66dab947e2fc","segmentId":"8d926159-ab58-47e8-99f9-be39c90fd534","sourceWindowId":"317871a8-92ab-43c5-8699-b6c701bfc6ae","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-6397,"op":"source.context"}
+{"text":"","version":1,"path":"2darray.cpp","snapshot":true,"doc":1,"seq":2,"ms":-6397,"op":"snap"}
+{"version":2,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":0,"length":0,"text":"#include <iostream>\nusing namespace std;"}],"doc":1,"seq":3,"ms":43943,"op":"edit"}
+{"version":3,"changes":[{"offset":40,"length":0,"text":"\n"}],"doc":1,"seq":4,"ms":45331,"op":"edit"}
+{"version":4,"changes":[{"offset":41,"length":0,"text":"\n"}],"doc":1,"seq":5,"ms":49266,"op":"edit"}
+{"version":5,"changes":[{"offset":42,"length":0,"text":"i"}],"doc":1,"seq":6,"ms":50127,"op":"edit"}
+{"version":6,"changes":[{"offset":43,"length":0,"text":"n"}],"doc":1,"seq":7,"ms":50469,"op":"edit"}
+{"version":7,"changes":[{"offset":44,"length":0,"text":"t"}],"doc":1,"seq":8,"ms":50813,"op":"edit"}
