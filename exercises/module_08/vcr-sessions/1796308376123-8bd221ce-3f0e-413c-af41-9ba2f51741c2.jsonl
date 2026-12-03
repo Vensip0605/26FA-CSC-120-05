@@ -30,3 +30,17 @@
 {"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_08/exam","confidence":2,"doc":3,"seq":29,"ms":1540523,"op":"terminal.start"}
 {"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"\u001b]633;C\u0007","doc":3,"seq":30,"ms":1540575,"op":"terminal.output"}
 {"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"how many scores (upto 20) ","doc":3,"seq":31,"ms":1540743,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"4","doc":3,"seq":32,"ms":1546369,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"\r\nscore 1 ","doc":3,"seq":33,"ms":1547350,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"3","doc":3,"seq":34,"ms":1548729,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"\r\nscore 2 ","doc":3,"seq":35,"ms":1549096,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"2","doc":3,"seq":36,"ms":1550830,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"3","doc":3,"seq":37,"ms":1551310,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"\r\nscore 3 ","doc":3,"seq":38,"ms":1551662,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"3","doc":3,"seq":39,"ms":1553183,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"4","doc":3,"seq":40,"ms":1554002,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"\r\nscore 4 ","doc":3,"seq":41,"ms":1554426,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"4","doc":3,"seq":42,"ms":1555839,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"3","doc":3,"seq":43,"ms":1556383,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"\r\n3 23 34 43 \r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":3,"seq":44,"ms":1556729,"op":"terminal.output"}
+{"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_08/exam","confidence":2,"exitCode":0,"doc":3,"seq":45,"ms":1556730,"op":"terminal.end"}
