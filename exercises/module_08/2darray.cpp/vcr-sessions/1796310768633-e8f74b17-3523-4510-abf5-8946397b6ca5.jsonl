@@ -1,0 +1,6 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_08/2darray.cpp","startedAt":"2026-12-03T15:12:48.633Z","attemptId":"304ffcc9-4cde-47ac-aeaa-365349e8ce7f","segmentId":"226cdd6b-0a8c-4c68-9221-de06bf04766d","sourceWindowId":"317871a8-92ab-43c5-8699-b6c701bfc6ae","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-4594,"op":"source.context"}
+{"source":"workspace","path":".","doc":1,"seq":2,"ms":-4594,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":3,"ms":-4516,"op":"fs.create"}
+{"source":"workspace","doc":1,"seq":4,"ms":24559,"op":"fs.delete"}
+{"source":"watcher","doc":1,"seq":5,"ms":24652,"op":"fs.delete"}
