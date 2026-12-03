@@ -1,3 +1,4 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_08/exam.dSYM/Contents/Resources/DWARF/exam","startedAt":"2026-12-01T15:18:24.915Z","attemptId":"acc20bb3-1737-4e61-929e-6735b5c83837","segmentId":"172f5970-8ca7-4394-b5bd-b444c246d63f","sourceWindowId":"0bd51735-f6eb-4245-b6f5-9c42f1a6ed79","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-758,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-758,"op":"fs.create"}
+{"seq":3,"ms":98675916,"op":"end"}

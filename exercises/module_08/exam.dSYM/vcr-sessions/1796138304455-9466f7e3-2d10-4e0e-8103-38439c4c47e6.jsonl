@@ -1,3 +1,4 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_08/exam.dSYM","startedAt":"2026-12-01T15:18:24.455Z","attemptId":"65836fff-080a-4ae5-8a77-f1aac0a2f597","segmentId":"fcb7739b-1669-44da-a6db-9c5fd7033cc2","sourceWindowId":"0bd51735-f6eb-4245-b6f5-9c42f1a6ed79","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-298,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-298,"op":"fs.create"}
+{"seq":3,"ms":98676376,"op":"end"}
