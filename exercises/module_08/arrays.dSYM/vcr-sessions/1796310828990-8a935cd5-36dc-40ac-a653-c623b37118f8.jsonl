@@ -79,3 +79,27 @@
 {"version":77,"changes":[{"offset":117,"length":0,"text":"("}],"doc":1,"seq":78,"ms":641806,"op":"edit"}
 {"version":78,"changes":[{"offset":127,"length":0,"text":")"}],"doc":1,"seq":79,"ms":646351,"op":"edit"}
 {"version":79,"changes":[{"offset":134,"length":0,"text":"("}],"doc":1,"seq":80,"ms":649162,"op":"edit"}
+{"version":80,"changes":[{"offset":144,"length":0,"text":")"}],"doc":1,"seq":81,"ms":652183,"op":"edit"}
+{"version":81,"changes":[{"offset":151,"length":0,"text":"("}],"doc":1,"seq":82,"ms":655963,"op":"edit"}
+{"version":82,"changes":[{"offset":161,"length":0,"text":")"}],"doc":1,"seq":83,"ms":659753,"op":"edit"}
+{"version":83,"changes":[{"offset":162,"length":0,"text":"''"}],"doc":1,"seq":84,"ms":661332,"op":"edit"}
+{"version":84,"changes":[{"offset":162,"length":2,"text":""}],"doc":1,"seq":85,"ms":662132,"op":"edit"}
+{"version":85,"changes":[{"offset":162,"length":0,"text":","}],"doc":1,"seq":86,"ms":664608,"op":"edit"}
+{"version":86,"changes":[{"offset":165,"length":0,"text":"\\"}],"doc":1,"seq":87,"ms":668331,"op":"edit"}
+{"version":87,"changes":[{"offset":165,"length":1,"text":""}],"doc":1,"seq":88,"ms":669030,"op":"edit"}
+{"version":88,"changes":[{"offset":164,"length":1,"text":""}],"doc":1,"seq":89,"ms":669346,"op":"edit"}
+{"version":89,"changes":[{"offset":163,"length":1,"text":""}],"doc":1,"seq":90,"ms":670054,"op":"edit"}
+{"version":90,"changes":[{"offset":53,"length":0,"text":"\n    "}],"doc":1,"seq":91,"ms":694384,"op":"edit"}
+{"version":91,"changes":[{"offset":58,"length":0,"text":"c"}],"doc":1,"seq":92,"ms":695515,"op":"edit"}
+{"version":92,"changes":[{"offset":59,"length":0,"text":"o"}],"doc":1,"seq":93,"ms":695960,"op":"edit"}
+{"version":93,"changes":[{"offset":60,"length":0,"text":"n"}],"doc":1,"seq":94,"ms":697598,"op":"edit"}
+{"version":94,"changes":[{"offset":61,"length":0,"text":"s"}],"doc":1,"seq":95,"ms":698036,"op":"edit"}
+{"version":95,"changes":[{"offset":62,"length":0,"text":"t"}],"doc":1,"seq":96,"ms":698542,"op":"edit"}
+{"version":96,"changes":[{"offset":63,"length":0,"text":" "}],"doc":1,"seq":97,"ms":698988,"op":"edit"}
+{"version":97,"changes":[{"offset":64,"length":0,"text":"i"}],"doc":1,"seq":98,"ms":707291,"op":"edit"}
+{"version":98,"changes":[{"offset":65,"length":0,"text":"n"}],"doc":1,"seq":99,"ms":707697,"op":"edit"}
+{"version":99,"changes":[{"offset":66,"length":0,"text":"t"}],"doc":1,"seq":100,"ms":708252,"op":"edit"}
+{"version":100,"changes":[{"offset":67,"length":0,"text":" "}],"doc":1,"seq":101,"ms":708711,"op":"edit"}
+{"text":"#include <iostream>\nusing namespace std;\n\nint main(){\n    const int r\n    int itemssold[5][5]{\n    (2,7,9,6,4),\n    (6,1,8,9,4),\n    (4,3,7,2,9),\n    (9,9,0,3,1),\n    (6,2,7,4,1),\n    }\n}","version":101,"snapshot":true,"doc":1,"seq":102,"ms":709549,"op":"edit"}
+{"version":102,"changes":[{"offset":69,"length":0,"text":"o"}],"doc":1,"seq":103,"ms":709992,"op":"edit"}
+{"version":103,"changes":[{"offset":70,"length":0,"text":"w"}],"doc":1,"seq":104,"ms":710770,"op":"edit"}
