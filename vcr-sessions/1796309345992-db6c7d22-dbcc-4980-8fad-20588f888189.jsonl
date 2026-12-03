@@ -1,0 +1,6 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":".","startedAt":"2026-12-03T14:49:05.992Z","attemptId":"cb1478fe-52d9-4930-9e8c-57156ea454cc","segmentId":"a88b98a9-3383-451e-89dd-ebc101ab0ede","sourceWindowId":"317871a8-92ab-43c5-8699-b6c701bfc6ae","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-55,"op":"source.context"}
+{"executionId":"f298e607-2a5f-4ac0-8d41-a0b0d2106f0d","name":"C/C++: g++ build active file","type":"cppbuild","path":".","doc":1,"seq":2,"ms":-55,"op":"task.start"}
+{"executionId":"f298e607-2a5f-4ac0-8d41-a0b0d2106f0d","processId":-1,"doc":1,"seq":3,"ms":4,"op":"task.processStart"}
+{"executionId":"f298e607-2a5f-4ac0-8d41-a0b0d2106f0d","exitCode":-1,"doc":1,"seq":4,"ms":255,"op":"task.processEnd"}
+{"executionId":"f298e607-2a5f-4ac0-8d41-a0b0d2106f0d","doc":1,"seq":5,"ms":255,"op":"task.end"}
