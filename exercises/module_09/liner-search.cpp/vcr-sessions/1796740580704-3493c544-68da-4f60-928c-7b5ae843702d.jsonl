@@ -1,0 +1,4 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_09/liner-search.cpp","startedAt":"2026-12-08T14:36:20.704Z","attemptId":"98b79bc0-bb25-427f-80c0-3765ac36cb0a","segmentId":"5a7dd4e8-b266-4a81-af84-ebb287eb9a83","sourceWindowId":"317871a8-92ab-43c5-8699-b6c701bfc6ae","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-168,"op":"source.context"}
+{"source":"workspace","path":".","doc":1,"seq":2,"ms":-168,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":3,"ms":-33,"op":"fs.create"}

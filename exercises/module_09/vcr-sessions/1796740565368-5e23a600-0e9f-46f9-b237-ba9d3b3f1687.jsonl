@@ -1,0 +1,15 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_09","startedAt":"2026-12-08T14:36:05.368Z","attemptId":"9f807ab2-1674-43a4-9f43-67ee00cd3171","segmentId":"3a42669b-a1a7-4c90-8bef-0fbb624f39df","sourceWindowId":"317871a8-92ab-43c5-8699-b6c701bfc6ae","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-9815,"op":"source.context"}
+{"source":"workspace","path":".","doc":1,"seq":2,"ms":-9815,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":3,"ms":-9731,"op":"fs.create"}
+{"text":"","version":1,"path":"liner-search.cpp","snapshot":true,"doc":2,"seq":4,"ms":15200,"op":"snap"}
+{"version":2,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":0,"length":0,"text":"#include <iostream>\nusing namespace std;"}],"doc":2,"seq":5,"ms":23595,"op":"edit"}
+{"version":3,"changes":[{"offset":40,"length":0,"text":"\n"}],"doc":2,"seq":6,"ms":33207,"op":"edit"}
+{"version":4,"changes":[{"offset":41,"length":0,"text":"\n"}],"doc":2,"seq":7,"ms":33647,"op":"edit"}
+{"version":5,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":42,"length":0,"text":"int linearSearch(const int arr[], int size, int value) \n{ \n   int index = 0;\t\t// Used as a subscript to search the array \n   int position = -1;\t// To record the position of the search value \n   bool found = false;\t// Flag to indicate if the value was found \n    \n   while (index < size && !found) \n   { \n       if (arr[index] == value)\t// If the value is found \n       { \n          found = true;             \t// Set the flag \n          position = index;         \t// Record the value's subscript \n       } \n       index++;                     \t// Go to the next element \n   } \n   return position;                 \t// Return the position, or −1 \n}\n"}],"doc":2,"seq":8,"ms":34717,"op":"edit"}
+{"version":6,"changes":[{"offset":688,"length":0,"text":"\n"}],"doc":2,"seq":9,"ms":38682,"op":"edit"}
+{"version":7,"changes":[{"offset":689,"length":0,"text":"i"}],"doc":2,"seq":10,"ms":39504,"op":"edit"}
+{"version":8,"changes":[{"offset":690,"length":0,"text":"n"}],"doc":2,"seq":11,"ms":39818,"op":"edit"}
+{"version":9,"changes":[{"offset":691,"length":0,"text":"t"}],"doc":2,"seq":12,"ms":40432,"op":"edit"}
+{"version":10,"changes":[{"offset":692,"length":0,"text":" "}],"doc":2,"seq":13,"ms":41154,"op":"edit"}
+{"version":11,"changes":[{"offset":693,"length":0,"text":"m"}],"doc":2,"seq":14,"ms":42108,"op":"edit"}
