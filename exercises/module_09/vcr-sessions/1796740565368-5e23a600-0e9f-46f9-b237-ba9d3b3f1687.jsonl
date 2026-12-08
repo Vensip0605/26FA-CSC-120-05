@@ -30,3 +30,10 @@
 {"version":26,"changes":[{"offset":703,"length":0,"text":" "}],"doc":2,"seq":29,"ms":85821,"op":"edit"}
 {"version":27,"changes":[{"offset":704,"length":0,"text":" "}],"doc":2,"seq":30,"ms":86067,"op":"edit"}
 {"version":28,"changes":[{"offset":705,"length":0,"text":" "}],"doc":2,"seq":31,"ms":86327,"op":"edit"}
+{"version":29,"changes":[{"offset":706,"length":17,"text":" "}],"doc":2,"seq":32,"ms":124210,"op":"edit"}
+{"version":30,"changes":[{"offset":707,"length":0,"text":"v"}],"doc":2,"seq":33,"ms":125736,"op":"edit"}
+{"version":31,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":708,"length":0,"text":"ector<int> numbers"}],"doc":2,"seq":34,"ms":127384,"op":"edit"}
+{"version":32,"changes":[{"offset":42,"length":645,"text":" "}],"doc":2,"seq":35,"ms":145040,"op":"edit"}
+{"version":33,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":43,"length":0,"text":"int linearSearch(vector<int> arr, int value) \n{ \n   int index = 0;\t\t// Used as a subscript to search the array \n   int position = -1;\t// To record the position of the search value \n   bool found = false;\t// Flag to indicate if the value was found \n    \n   while (index < arr.size() && !found) \n   { \n       if (arr[index] == value)\t// If the value is found \n       { \n          found = true;             \t// Set the flag \n          position = index;         \t// Record the value's subscript \n       } \n       index++;                     \t// Go to the next element \n   } \n   return position;                 \t// Return the position, or −1 \n}\n"}],"doc":2,"seq":36,"ms":153239,"op":"edit"}
+{"version":34,"changes":[{"offset":42,"length":1,"text":""}],"doc":2,"seq":37,"ms":156798,"op":"edit"}
+{"version":35,"changes":[{"offset":756,"length":0,"text":"\n     "}],"doc":2,"seq":38,"ms":161038,"op":"edit"}
