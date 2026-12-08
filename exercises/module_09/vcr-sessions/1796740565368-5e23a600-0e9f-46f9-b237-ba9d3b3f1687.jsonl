@@ -178,3 +178,40 @@
 {"version":174,"changes":[{"offset":843,"length":0,"text":"o"}],"doc":2,"seq":177,"ms":581490,"op":"edit"}
 {"version":175,"changes":[{"offset":844,"length":0,"text":"s"}],"doc":2,"seq":178,"ms":582070,"op":"edit"}
 {"version":176,"changes":[{"offset":845,"length":0,"text":" "}],"doc":2,"seq":179,"ms":582692,"op":"edit"}
+{"version":177,"changes":[{"offset":846,"length":0,"text":"="}],"doc":2,"seq":180,"ms":585114,"op":"edit"}
+{"version":178,"changes":[{"offset":847,"length":0,"text":" "}],"doc":2,"seq":181,"ms":586370,"op":"edit"}
+{"version":179,"changes":[{"offset":873,"length":0,"text":";"}],"doc":2,"seq":182,"ms":598660,"op":"edit"}
+{"version":180,"changes":[{"offset":874,"length":0,"text":"\n    "}],"doc":2,"seq":183,"ms":599296,"op":"edit"}
+{"version":181,"changes":[{"offset":879,"length":0,"text":"i"}],"doc":2,"seq":184,"ms":604342,"op":"edit"}
+{"version":182,"changes":[{"offset":880,"length":0,"text":"f"}],"doc":2,"seq":185,"ms":604723,"op":"edit"}
+{"version":183,"changes":[{"offset":881,"length":0,"text":" "}],"doc":2,"seq":186,"ms":605029,"op":"edit"}
+{"version":184,"changes":[{"offset":882,"length":0,"text":"()"}],"doc":2,"seq":187,"ms":607459,"op":"edit"}
+{"version":185,"changes":[{"offset":883,"length":0,"text":"p"}],"doc":2,"seq":188,"ms":608347,"op":"edit"}
+{"version":186,"changes":[{"offset":884,"length":0,"text":"o"}],"doc":2,"seq":189,"ms":608620,"op":"edit"}
+{"version":187,"changes":[{"offset":885,"length":0,"text":"s"}],"doc":2,"seq":190,"ms":608999,"op":"edit"}
+{"version":188,"changes":[{"offset":886,"length":0,"text":" "}],"doc":2,"seq":191,"ms":610505,"op":"edit"}
+{"version":189,"changes":[{"offset":887,"length":0,"text":">"}],"doc":2,"seq":192,"ms":611396,"op":"edit"}
+{"version":190,"changes":[{"offset":888,"length":0,"text":"="}],"doc":2,"seq":193,"ms":612554,"op":"edit"}
+{"version":191,"changes":[{"offset":889,"length":0,"text":" "}],"doc":2,"seq":194,"ms":614140,"op":"edit"}
+{"version":192,"changes":[{"offset":890,"length":0,"text":"0"}],"doc":2,"seq":195,"ms":614969,"op":"edit"}
+{"version":193,"changes":[{"offset":892,"length":0,"text":"{}"}],"doc":2,"seq":196,"ms":618573,"op":"edit"}
+{"version":194,"changes":[{"offset":893,"length":0,"text":"\n        \n    "}],"doc":2,"seq":197,"ms":619061,"op":"edit"}
+{"version":195,"changes":[{"offset":902,"length":0,"text":"c"}],"doc":2,"seq":198,"ms":622751,"op":"edit"}
+{"version":196,"changes":[{"offset":903,"length":0,"text":"o"}],"doc":2,"seq":199,"ms":623039,"op":"edit"}
+{"version":197,"changes":[{"offset":904,"length":0,"text":"u"}],"doc":2,"seq":200,"ms":623792,"op":"edit"}
+{"version":198,"changes":[{"offset":905,"length":0,"text":"t"}],"doc":2,"seq":201,"ms":624039,"op":"edit"}
+{"version":199,"changes":[{"offset":906,"length":0,"text":" "}],"doc":2,"seq":202,"ms":624600,"op":"edit"}
+{"version":200,"changes":[{"offset":907,"length":0,"text":"<"}],"doc":2,"seq":203,"ms":626541,"op":"edit"}
+{"text":"#include <iostream>\n#include <vector>\nusing namespace std;\n\nint linearSearch(vector<int> arr, int value) \n{ \n   int index = 0;\t\t// Used as a subscript to search the array \n   int position = -1;\t// To record the position of the search value \n   bool found = false;\t// Flag to indicate if the value was found \n    \n   while (index < arr.size() && !found) \n   { \n       if (arr[index] == value)\t// If the value is found \n       { \n          found = true;             \t// Set the flag \n          position = index;         \t// Record the value's subscript \n       } \n       index++;                     \t// Go to the next element \n   } \n   return position;                 \t// Return the position, or −1 \n}\n\n\nint main (){\n    vector<int> numbers = {64, 5, 53, 77, 125, 85, 37};\n    int num;\n    cout << \"Enter a number: \";\n    cin >> num;\n    int pos = linearSearch(numbers,num);\n    if (pos >= 0){\n        cout <<\n    }\n}","version":201,"snapshot":true,"doc":2,"seq":204,"ms":626772,"op":"edit"}
+{"version":202,"changes":[{"offset":909,"length":0,"text":" "}],"doc":2,"seq":205,"ms":627211,"op":"edit"}
+{"version":203,"changes":[{"offset":910,"length":0,"text":"\"\""}],"doc":2,"seq":206,"ms":628134,"op":"edit"}
+{"version":204,"changes":[{"offset":911,"length":0,"text":"f"}],"doc":2,"seq":207,"ms":630005,"op":"edit"}
+{"version":205,"changes":[{"offset":912,"length":0,"text":"o"}],"doc":2,"seq":208,"ms":630307,"op":"edit"}
+{"version":206,"changes":[{"offset":912,"length":1,"text":""}],"doc":2,"seq":209,"ms":630922,"op":"edit"}
+{"version":207,"changes":[{"offset":911,"length":1,"text":""}],"doc":2,"seq":210,"ms":631416,"op":"edit"}
+{"version":208,"changes":[{"offset":911,"length":0,"text":"F"}],"doc":2,"seq":211,"ms":632187,"op":"edit"}
+{"version":209,"changes":[{"offset":912,"length":0,"text":"o"}],"doc":2,"seq":212,"ms":633003,"op":"edit"}
+{"version":210,"changes":[{"offset":913,"length":0,"text":"u"}],"doc":2,"seq":213,"ms":633375,"op":"edit"}
+{"version":211,"changes":[{"offset":914,"length":0,"text":"n"}],"doc":2,"seq":214,"ms":633713,"op":"edit"}
+{"version":212,"changes":[{"offset":915,"length":0,"text":"d"}],"doc":2,"seq":215,"ms":634991,"op":"edit"}
+{"version":213,"changes":[{"offset":916,"length":0,"text":" "}],"doc":2,"seq":216,"ms":635588,"op":"edit"}
