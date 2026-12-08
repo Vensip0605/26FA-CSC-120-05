@@ -684,3 +684,35 @@
 {"doc":3,"seq":683,"ms":2846253,"op":"save"}
 {"version":344,"changes":[{"offset":325,"length":1,"text":""}],"doc":3,"seq":684,"ms":2854989,"op":"edit"}
 {"version":345,"changes":[{"offset":325,"length":0,"text":"s"}],"doc":3,"seq":685,"ms":2856125,"op":"edit"}
+{"version":346,"changes":[{"offset":363,"length":1,"text":""}],"doc":3,"seq":686,"ms":2863367,"op":"edit"}
+{"version":347,"changes":[{"offset":363,"length":0,"text":" "}],"doc":3,"seq":687,"ms":2864265,"op":"edit"}
+{"version":348,"changes":[{"offset":364,"length":0,"text":"0"}],"doc":3,"seq":688,"ms":2864540,"op":"edit"}
+{"doc":3,"seq":689,"ms":2866089,"op":"save"}
+{"version":349,"changes":[{"offset":129,"length":1,"text":""}],"doc":3,"seq":690,"ms":2873783,"op":"edit"}
+{"version":350,"changes":[{"offset":129,"length":0,"text":":"}],"doc":3,"seq":691,"ms":2876207,"op":"edit"}
+{"version":351,"changes":[{"offset":188,"length":1,"text":""}],"doc":3,"seq":692,"ms":2880165,"op":"edit"}
+{"version":352,"changes":[{"offset":188,"length":0,"text":":"}],"doc":3,"seq":693,"ms":2882152,"op":"edit"}
+{"doc":3,"seq":694,"ms":2889730,"op":"save"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_09/2D-array","confidence":2,"doc":1,"seq":695,"ms":2890537,"op":"terminal.start"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\u001b]633;C\u0007","doc":1,"seq":696,"ms":2890588,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":" Enter number of rows: ","doc":1,"seq":697,"ms":2890825,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"1","doc":1,"seq":698,"ms":2899258,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"^[[A","doc":1,"seq":699,"ms":2900076,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"^[[B","doc":1,"seq":700,"ms":2900138,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\b \b","doc":1,"seq":701,"ms":2901547,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\b \b","doc":1,"seq":702,"ms":2901842,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\b \b\b \b","doc":1,"seq":703,"ms":2902089,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\b \b","doc":1,"seq":704,"ms":2902716,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\b \b","doc":1,"seq":705,"ms":2903008,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\b \b\b \b","doc":1,"seq":706,"ms":2903333,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"^[[B","doc":1,"seq":707,"ms":2904242,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\b \b","doc":1,"seq":708,"ms":2905551,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\b \b","doc":1,"seq":709,"ms":2905869,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\b \b\b \b","doc":1,"seq":710,"ms":2906162,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\r\n Enter number of columns: ","doc":1,"seq":711,"ms":2906851,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"5","doc":1,"seq":712,"ms":2908252,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\r\n1 2 3 4 5 \u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":1,"seq":713,"ms":2908392,"op":"terminal.output"}
+{"executionId":"da883fa7-e582-465e-97f6-b5a22ca2c3fa","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_09/2D-array","confidence":2,"exitCode":0,"doc":1,"seq":714,"ms":2908393,"op":"terminal.end"}
+{"executionId":"1b3af5b2-39f6-4326-a108-d5a47816372b","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","commandLine":"","confidence":2,"doc":1,"seq":715,"ms":2912514,"op":"terminal.start"}
+{"executionId":"1b3af5b2-39f6-4326-a108-d5a47816372b","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\u001b]633;C\u0007","doc":1,"seq":716,"ms":2912515,"op":"terminal.output"}
+{"executionId":"1b3af5b2-39f6-4326-a108-d5a47816372b","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","commandLine":"","confidence":2,"exitCode":null,"doc":1,"seq":717,"ms":2912515,"op":"terminal.end"}
