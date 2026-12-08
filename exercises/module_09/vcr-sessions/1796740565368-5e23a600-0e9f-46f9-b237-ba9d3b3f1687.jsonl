@@ -91,3 +91,28 @@
 {"version":87,"changes":[{"offset":810,"length":0,"text":">"}],"doc":2,"seq":90,"ms":221986,"op":"edit"}
 {"version":88,"changes":[{"offset":811,"length":0,"text":">"}],"doc":2,"seq":91,"ms":222182,"op":"edit"}
 {"version":89,"changes":[{"offset":812,"length":0,"text":" "}],"doc":2,"seq":92,"ms":222545,"op":"edit"}
+{"version":90,"changes":[{"offset":813,"length":0,"text":"n"}],"doc":2,"seq":93,"ms":223442,"op":"edit"}
+{"version":91,"changes":[{"offset":814,"length":0,"text":"u"}],"doc":2,"seq":94,"ms":223852,"op":"edit"}
+{"version":92,"changes":[{"offset":815,"length":0,"text":"m"}],"doc":2,"seq":95,"ms":224233,"op":"edit"}
+{"version":93,"changes":[{"offset":816,"length":0,"text":"b"}],"doc":2,"seq":96,"ms":225427,"op":"edit"}
+{"version":94,"changes":[{"offset":817,"length":0,"text":"e"}],"doc":2,"seq":97,"ms":225834,"op":"edit"}
+{"version":95,"changes":[{"offset":818,"length":0,"text":"r"}],"doc":2,"seq":98,"ms":226155,"op":"edit"}
+{"version":96,"changes":[{"offset":819,"length":0,"text":" "}],"doc":2,"seq":99,"ms":227048,"op":"edit"}
+{"version":97,"changes":[{"offset":819,"length":1,"text":""}],"doc":2,"seq":100,"ms":227785,"op":"edit"}
+{"version":98,"changes":[{"offset":819,"length":0,"text":";"}],"doc":2,"seq":101,"ms":228641,"op":"edit"}
+{"version":99,"changes":[{"offset":820,"length":0,"text":"\n    "}],"doc":2,"seq":102,"ms":230184,"op":"edit"}
+{"version":100,"changes":[{"offset":825,"length":0,"text":"\n    "},{"offset":821,"length":4,"text":""}],"doc":2,"seq":103,"ms":231091,"op":"edit"}
+{"text":"#include <iostream>\nusing namespace std;\n\nint linearSearch(vector<int> arr, int value) \n{ \n   int index = 0;\t\t// Used as a subscript to search the array \n   int position = -1;\t// To record the position of the search value \n   bool found = false;\t// Flag to indicate if the value was found \n    \n   while (index < arr.size() && !found) \n   { \n       if (arr[index] == value)\t// If the value is found \n       { \n          found = true;             \t// Set the flag \n          position = index;         \t// Record the value's subscript \n       } \n       index++;                     \t// Go to the next element \n   } \n   return position;                 \t// Return the position, or −1 \n}\n\n\nint main (){\n    vector<int> numbers = {64, 5, 53, 77, 125, 85, 37};\n    int number;\n    cout << \"Enter a number \";\n    cin >> number;\n\n\n}","version":101,"snapshot":true,"doc":2,"seq":104,"ms":248788,"op":"edit"}
+{"version":102,"changes":[{"offset":821,"length":1,"text":""}],"doc":2,"seq":105,"ms":252367,"op":"edit"}
+{"version":103,"changes":[{"offset":820,"length":1,"text":""}],"doc":2,"seq":106,"ms":253351,"op":"edit"}
+{"version":104,"changes":[{"offset":820,"length":0,"text":"\n    "}],"doc":2,"seq":107,"ms":254307,"op":"edit"}
+{"version":105,"changes":[{"offset":825,"length":0,"text":"√"}],"doc":2,"seq":108,"ms":257521,"op":"edit"}
+{"version":106,"changes":[{"offset":825,"length":1,"text":""}],"doc":2,"seq":109,"ms":258669,"op":"edit"}
+{"version":107,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":825,"length":0,"text":"int linearSearch"}],"doc":2,"seq":110,"ms":260765,"op":"edit"}
+{"version":108,"changes":[{"offset":841,"length":0,"text":"()"}],"doc":2,"seq":111,"ms":263769,"op":"edit"}
+{"version":109,"changes":[{"offset":827,"length":1,"text":""}],"doc":2,"seq":112,"ms":276713,"op":"edit"}
+{"version":110,"changes":[{"offset":826,"length":1,"text":""}],"doc":2,"seq":113,"ms":277105,"op":"edit"}
+{"version":111,"changes":[{"offset":825,"length":1,"text":""}],"doc":2,"seq":114,"ms":277552,"op":"edit"}
+{"version":112,"changes":[{"offset":821,"length":4,"text":""}],"doc":2,"seq":115,"ms":278020,"op":"edit"}
+{"version":113,"changes":[{"offset":820,"length":1,"text":""}],"doc":2,"seq":116,"ms":279270,"op":"edit"}
+{"version":114,"changes":[{"offset":820,"length":0,"text":"\n    "}],"doc":2,"seq":117,"ms":280490,"op":"edit"}
