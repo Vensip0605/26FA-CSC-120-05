@@ -44,3 +44,4 @@
 {"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"3","doc":3,"seq":43,"ms":1556383,"op":"terminal.output"}
 {"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","data":"\r\n3 23 34 43 \r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":3,"seq":44,"ms":1556729,"op":"terminal.output"}
 {"executionId":"36277154-2526-4ce5-babf-672438df9d25","terminalId":"41cc3ca5-a084-4ce8-be65-0c0e9db13067","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_08/exam","confidence":2,"exitCode":0,"doc":3,"seq":45,"ms":1556730,"op":"terminal.end"}
+{"text":"#include <iostream>\nusing namespace std;\n\nint main()\n{\n    int size\n}\n","version":1,"path":"sum.cpp","snapshot":true,"doc":4,"seq":46,"ms":430666940,"op":"snap"}
