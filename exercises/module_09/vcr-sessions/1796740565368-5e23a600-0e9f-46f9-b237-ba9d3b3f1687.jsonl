@@ -336,3 +336,4 @@
 {"executionId":"5be48450-8897-4455-8c36-cc66d0f89cec","terminalId":"8871aa84-564b-4191-afe9-f930a8d2fd44","data":"\r\nFound 64at position0\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                          \r \r","doc":1,"seq":335,"ms":1138528,"op":"terminal.output"}
 {"executionId":"5be48450-8897-4455-8c36-cc66d0f89cec","terminalId":"8871aa84-564b-4191-afe9-f930a8d2fd44","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_09/liner-search","confidence":2,"exitCode":0,"doc":1,"seq":336,"ms":1138528,"op":"terminal.end"}
 {"version":326,"changes":[{"offset":891,"length":0,"text":" "}],"doc":2,"seq":337,"ms":1147088,"op":"edit"}
+{"doc":2,"seq":338,"ms":2098461,"op":"save"}

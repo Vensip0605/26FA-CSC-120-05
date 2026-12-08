@@ -361,3 +361,11 @@
 {"version":358,"changes":[{"offset":44,"length":1,"text":""}],"doc":1,"seq":360,"ms":430601632,"op":"edit"}
 {"version":359,"changes":[{"offset":44,"length":1,"text":" "}],"doc":1,"seq":361,"ms":430601682,"op":"edit"}
 {"doc":1,"seq":362,"ms":430601700,"op":"save"}
+{"version":360,"changes":[{"offset":44,"length":1,"text":""}],"doc":1,"seq":363,"ms":431844540,"op":"edit"}
+{"version":361,"changes":[{"offset":43,"length":1,"text":""}],"doc":1,"seq":364,"ms":431844807,"op":"edit"}
+{"version":362,"changes":[{"offset":42,"length":1,"text":""}],"doc":1,"seq":365,"ms":431845059,"op":"edit"}
+{"version":363,"changes":[{"offset":41,"length":1,"text":""}],"doc":1,"seq":366,"ms":431845352,"op":"edit"}
+{"doc":1,"seq":367,"ms":431847124,"op":"save"}
+{"executionId":"f9c8de75-5afc-4dee-80f3-6d26fca9a294","terminalId":"ab7fd967-f3a2-4d1b-be98-3117eab05333","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_08/arrays.dSYM/2darray","confidence":2,"path":".","doc":2,"seq":368,"ms":431847867,"op":"terminal.start"}
+{"executionId":"f9c8de75-5afc-4dee-80f3-6d26fca9a294","terminalId":"ab7fd967-f3a2-4d1b-be98-3117eab05333","data":"\u001b]633;C\u0007\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":2,"seq":369,"ms":431847903,"op":"terminal.output"}
+{"executionId":"f9c8de75-5afc-4dee-80f3-6d26fca9a294","terminalId":"ab7fd967-f3a2-4d1b-be98-3117eab05333","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_08/arrays.dSYM/2darray","confidence":2,"exitCode":0,"doc":2,"seq":370,"ms":431847903,"op":"terminal.end"}
