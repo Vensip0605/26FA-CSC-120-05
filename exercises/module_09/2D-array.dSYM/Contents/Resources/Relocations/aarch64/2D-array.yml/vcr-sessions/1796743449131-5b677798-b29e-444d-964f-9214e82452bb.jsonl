@@ -1,3 +1,4 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_09/2D-array.dSYM/Contents/Resources/Relocations/aarch64/2D-array.yml","startedAt":"2026-12-08T15:24:09.131Z","attemptId":"458990e8-c0c9-4d26-8c75-2f80b02d3c13","segmentId":"9b69bfae-c1a7-4d3e-b558-eab917b11866","sourceWindowId":"317871a8-92ab-43c5-8699-b6c701bfc6ae","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-16644,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-16644,"op":"fs.create"}
+{"seq":3,"ms":119908721,"op":"end"}

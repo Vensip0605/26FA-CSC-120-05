@@ -716,3 +716,4 @@
 {"executionId":"1b3af5b2-39f6-4326-a108-d5a47816372b","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","commandLine":"","confidence":2,"doc":1,"seq":715,"ms":2912514,"op":"terminal.start"}
 {"executionId":"1b3af5b2-39f6-4326-a108-d5a47816372b","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","data":"\u001b]633;C\u0007","doc":1,"seq":716,"ms":2912515,"op":"terminal.output"}
 {"executionId":"1b3af5b2-39f6-4326-a108-d5a47816372b","terminalId":"c6e97262-60cc-4803-91cc-1473719c62c7","commandLine":"","confidence":2,"exitCode":null,"doc":1,"seq":717,"ms":2912515,"op":"terminal.end"}
+{"seq":718,"ms":122792484,"op":"end"}

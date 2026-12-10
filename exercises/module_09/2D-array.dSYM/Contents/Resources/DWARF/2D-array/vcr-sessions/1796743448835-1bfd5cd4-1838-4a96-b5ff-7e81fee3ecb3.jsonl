@@ -1,3 +1,4 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_09/2D-array.dSYM/Contents/Resources/DWARF/2D-array","startedAt":"2026-12-08T15:24:08.835Z","attemptId":"6e815be7-e084-4ddd-bfe2-8cda5f648421","segmentId":"e63ff992-e709-473b-985f-2d7c43b8cce6","sourceWindowId":"317871a8-92ab-43c5-8699-b6c701bfc6ae","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-16348,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-16348,"op":"fs.create"}
+{"seq":3,"ms":119909017,"op":"end"}

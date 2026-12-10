@@ -1,3 +1,4 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_08/arrays.dSYM/2darray.dSYM/Contents/Resources/DWARF/2darray","startedAt":"2026-12-03T15:32:33.407Z","attemptId":"da053482-a2a9-495e-9a08-3e6de6e6f8f7","segmentId":"c5fd166c-54a1-4509-be88-d16d5decb531","sourceWindowId":"317871a8-92ab-43c5-8699-b6c701bfc6ae","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-829,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-829,"op":"fs.create"}
+{"seq":3,"ms":551404445,"op":"end"}

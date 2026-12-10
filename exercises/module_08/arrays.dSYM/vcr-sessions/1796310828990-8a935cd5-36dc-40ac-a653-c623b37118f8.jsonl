@@ -369,3 +369,4 @@
 {"executionId":"f9c8de75-5afc-4dee-80f3-6d26fca9a294","terminalId":"ab7fd967-f3a2-4d1b-be98-3117eab05333","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_08/arrays.dSYM/2darray","confidence":2,"path":".","doc":2,"seq":368,"ms":431847867,"op":"terminal.start"}
 {"executionId":"f9c8de75-5afc-4dee-80f3-6d26fca9a294","terminalId":"ab7fd967-f3a2-4d1b-be98-3117eab05333","data":"\u001b]633;C\u0007\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":2,"seq":369,"ms":431847903,"op":"terminal.output"}
 {"executionId":"f9c8de75-5afc-4dee-80f3-6d26fca9a294","terminalId":"ab7fd967-f3a2-4d1b-be98-3117eab05333","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_08/arrays.dSYM/2darray","confidence":2,"exitCode":0,"doc":2,"seq":370,"ms":431847903,"op":"terminal.end"}
+{"seq":371,"ms":552528862,"op":"end"}

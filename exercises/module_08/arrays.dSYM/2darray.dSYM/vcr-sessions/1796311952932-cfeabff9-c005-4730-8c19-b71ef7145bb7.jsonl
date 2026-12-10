@@ -1,3 +1,4 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_08/arrays.dSYM/2darray.dSYM","startedAt":"2026-12-03T15:32:32.933Z","attemptId":"56c62b9f-ed02-4613-952b-b11ec11298f1","segmentId":"a22fe649-9ac0-4ae4-bd90-9ecc0d6b56f3","sourceWindowId":"317871a8-92ab-43c5-8699-b6c701bfc6ae","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-355,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-355,"op":"fs.create"}
+{"seq":3,"ms":551404919,"op":"end"}

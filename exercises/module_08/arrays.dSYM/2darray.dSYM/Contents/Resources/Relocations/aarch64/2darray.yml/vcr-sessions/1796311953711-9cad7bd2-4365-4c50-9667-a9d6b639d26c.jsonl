@@ -1,3 +1,4 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_08/arrays.dSYM/2darray.dSYM/Contents/Resources/Relocations/aarch64/2darray.yml","startedAt":"2026-12-03T15:32:33.711Z","attemptId":"d092cedf-be36-4d58-bdb8-6239aafc7fc1","segmentId":"0dc6da17-d532-4736-acf2-27baf86df9b9","sourceWindowId":"317871a8-92ab-43c5-8699-b6c701bfc6ae","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-1133,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-1133,"op":"fs.create"}
+{"seq":3,"ms":551404141,"op":"end"}

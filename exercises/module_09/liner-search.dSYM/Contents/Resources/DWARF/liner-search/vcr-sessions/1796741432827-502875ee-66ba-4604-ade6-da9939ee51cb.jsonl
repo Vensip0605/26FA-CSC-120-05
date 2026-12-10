@@ -1,3 +1,4 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_09/liner-search.dSYM/Contents/Resources/DWARF/liner-search","startedAt":"2026-12-08T14:50:32.827Z","attemptId":"69f34aac-50de-4cb8-9855-08098d8ddecb","segmentId":"75cc2355-25dd-4582-b236-5b4abe70d6d8","sourceWindowId":"317871a8-92ab-43c5-8699-b6c701bfc6ae","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-783,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-783,"op":"fs.create"}
+{"seq":3,"ms":121925025,"op":"end"}
