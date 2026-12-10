@@ -1,0 +1,4 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_09/bubble.cpp","startedAt":"2026-12-10T14:15:32.998Z","attemptId":"c800c3fd-1d80-465d-8ce0-b037c47f91bb","segmentId":"23ca58c3-be8f-43c4-990c-cc86a469e2a0","sourceWindowId":"d261fa96-2e59-4b25-a9be-9bd355b04cae","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-193,"op":"source.context"}
+{"source":"workspace","path":".","doc":1,"seq":2,"ms":-193,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":3,"ms":-59,"op":"fs.create"}
