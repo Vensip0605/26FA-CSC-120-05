@@ -400,3 +400,19 @@
 {"executionId":"ca4eabfc-c74c-4834-9538-1c27957bed0d","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","data":"42 12 5 18 67 84 32 \r\nsorted: \r\n5 12 18 32 42 67 84 \r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                          \r \r","doc":3,"seq":399,"ms":2827873,"op":"terminal.output"}
 {"executionId":"ca4eabfc-c74c-4834-9538-1c27957bed0d","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_09/bubble","confidence":2,"exitCode":0,"doc":3,"seq":400,"ms":2827874,"op":"terminal.end"}
 {"text":"","version":1,"path":"selectionsort.cpp","snapshot":true,"doc":4,"seq":401,"ms":4213344,"op":"snap"}
+{"version":2,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":0,"length":0,"text":"#include <iostream>\n\nusing namespace std;"}],"doc":4,"seq":402,"ms":4232498,"op":"edit"}
+{"version":3,"changes":[{"offset":41,"length":0,"text":"\n"}],"doc":4,"seq":403,"ms":4246980,"op":"edit"}
+{"version":4,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":42,"length":0,"text":"void selectionSort(int array[], int size) {\n    for (int i = 0; i < size - 1; i++) {\n        int minIndex = i;\n\n        // Find smallest element in the unsorted part\n        for (int j = i + 1; j < size; j++) {\n            if (array[j] < array[minIndex]) {\n                minIndex = j;\n            }\n        }\n        // Swap into correct position\n        int temp = array[i];\n        array[i] = array[minIndex];\n        array[minIndex] = temp;\n    }\n}\n"}],"doc":4,"seq":404,"ms":4247915,"op":"edit"}
+{"version":5,"changes":[{"offset":496,"length":0,"text":"i"}],"doc":4,"seq":405,"ms":4250296,"op":"edit"}
+{"version":6,"changes":[{"offset":497,"length":0,"text":"n"}],"doc":4,"seq":406,"ms":4250629,"op":"edit"}
+{"version":7,"changes":[{"offset":498,"length":0,"text":"t"}],"doc":4,"seq":407,"ms":4250851,"op":"edit"}
+{"version":8,"changes":[{"offset":499,"length":0,"text":" "}],"doc":4,"seq":408,"ms":4251118,"op":"edit"}
+{"version":9,"changes":[{"offset":500,"length":0,"text":"m"}],"doc":4,"seq":409,"ms":4251945,"op":"edit"}
+{"version":10,"changes":[{"offset":501,"length":0,"text":"a"}],"doc":4,"seq":410,"ms":4252174,"op":"edit"}
+{"version":11,"changes":[{"offset":502,"length":0,"text":"i"}],"doc":4,"seq":411,"ms":4252612,"op":"edit"}
+{"version":12,"changes":[{"offset":503,"length":0,"text":"n"}],"doc":4,"seq":412,"ms":4252996,"op":"edit"}
+{"version":13,"changes":[{"offset":504,"length":0,"text":" "}],"doc":4,"seq":413,"ms":4253868,"op":"edit"}
+{"version":14,"changes":[{"offset":505,"length":0,"text":"()"}],"doc":4,"seq":414,"ms":4255132,"op":"edit"}
+{"version":15,"changes":[{"offset":507,"length":0,"text":"{}"}],"doc":4,"seq":415,"ms":4258732,"op":"edit"}
+{"version":16,"changes":[{"offset":508,"length":0,"text":"\n    \n"}],"doc":4,"seq":416,"ms":4259091,"op":"edit"}
+{"version":17,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":513,"length":0,"text":"const int SIZE = 7;\n    int arr[] = {42, 12, 5, 18, 67, 84, 32};\n"}],"doc":4,"seq":417,"ms":4287153,"op":"edit"}
