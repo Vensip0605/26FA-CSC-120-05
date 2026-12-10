@@ -232,3 +232,14 @@
 {"executionId":"285a91bc-bb23-465c-834c-c87d178daa30","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","data":"\u001b]633;C\u0007","doc":3,"seq":231,"ms":2365485,"op":"terminal.output"}
 {"executionId":"285a91bc-bb23-465c-834c-c87d178daa30","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","data":"42 12 5 18 67 84 32 \r\nsorted: \r\n5 12 18 32 42 67 84 \r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                          \r \r","doc":3,"seq":232,"ms":2365708,"op":"terminal.output"}
 {"executionId":"285a91bc-bb23-465c-834c-c87d178daa30","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_09/bubble","confidence":2,"exitCode":0,"doc":3,"seq":233,"ms":2365708,"op":"terminal.end"}
+{"version":220,"changes":[{"offset":422,"length":0,"text":"\n"}],"doc":1,"seq":234,"ms":2375555,"op":"edit"}
+{"version":221,"changes":[{"offset":423,"length":0,"text":"\n"}],"doc":1,"seq":235,"ms":2376148,"op":"edit"}
+{"version":222,"changes":[{"offset":424,"length":0,"text":"v"}],"doc":1,"seq":236,"ms":2377778,"op":"edit"}
+{"version":223,"changes":[{"offset":425,"length":0,"text":"o"}],"doc":1,"seq":237,"ms":2378221,"op":"edit"}
+{"version":224,"changes":[{"offset":426,"length":0,"text":"i"}],"doc":1,"seq":238,"ms":2378644,"op":"edit"}
+{"version":225,"changes":[{"offset":427,"length":0,"text":"d"}],"doc":1,"seq":239,"ms":2379485,"op":"edit"}
+{"version":226,"changes":[{"offset":427,"length":1,"text":""}],"doc":1,"seq":240,"ms":2417551,"op":"edit"}
+{"version":227,"changes":[{"offset":427,"length":0,"text":"d"}],"doc":1,"seq":241,"ms":2422410,"op":"edit"}
+{"version":228,"changes":[{"offset":428,"length":0,"text":" "}],"doc":1,"seq":242,"ms":2426095,"op":"edit"}
+{"version":229,"changes":[{"offset":429,"length":0,"text":"()"}],"doc":1,"seq":243,"ms":2430148,"op":"edit"}
+{"version":230,"changes":[{"offset":429,"length":2,"text":""}],"doc":1,"seq":244,"ms":2431208,"op":"edit"}
