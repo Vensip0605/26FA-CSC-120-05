@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"exercises/module_09/bubble.dSYM/Contents/Resources/DWARF/bubble","startedAt":"2026-12-10T14:51:31.658Z","attemptId":"69296de2-6c98-451e-af05-b95b89251ddf","segmentId":"7f203a2e-adba-474b-8ffb-ed6b691cd6ed","sourceWindowId":"d261fa96-2e59-4b25-a9be-9bd355b04cae","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-885,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-885,"op":"fs.create"}
