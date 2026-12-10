@@ -196,3 +196,39 @@
 {"executionId":"16bf7968-15ea-4a70-a14b-ab532b074ee5","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","data":"\u001b]633;C\u0007","doc":3,"seq":195,"ms":2181018,"op":"terminal.output"}
 {"executionId":"16bf7968-15ea-4a70-a14b-ab532b074ee5","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","data":"5 12 18 32 42 67 84 \r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":3,"seq":196,"ms":2181200,"op":"terminal.output"}
 {"executionId":"16bf7968-15ea-4a70-a14b-ab532b074ee5","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_09/bubble","confidence":2,"exitCode":0,"doc":3,"seq":197,"ms":2181200,"op":"terminal.end"}
+{"version":190,"changes":[{"offset":504,"length":0,"text":"\n    "}],"doc":1,"seq":198,"ms":2311826,"op":"edit"}
+{"version":191,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":509,"length":0,"text":"for (int i = 0; i < size; i++)\n    {\n        cout << arr[i] << \" \";\n    }"}],"doc":1,"seq":199,"ms":2325333,"op":"edit"}
+{"version":192,"changes":[{"offset":582,"length":0,"text":"\n    "}],"doc":1,"seq":200,"ms":2326860,"op":"edit"}
+{"version":193,"changes":[{"offset":587,"length":0,"text":"c"}],"doc":1,"seq":201,"ms":2327615,"op":"edit"}
+{"version":194,"changes":[{"offset":588,"length":0,"text":"o"}],"doc":1,"seq":202,"ms":2327913,"op":"edit"}
+{"version":195,"changes":[{"offset":589,"length":0,"text":"u"}],"doc":1,"seq":203,"ms":2328241,"op":"edit"}
+{"version":196,"changes":[{"offset":590,"length":0,"text":"t"}],"doc":1,"seq":204,"ms":2329446,"op":"edit"}
+{"version":197,"changes":[{"offset":591,"length":0,"text":"<"}],"doc":1,"seq":205,"ms":2330267,"op":"edit"}
+{"version":198,"changes":[{"offset":592,"length":0,"text":"<"}],"doc":1,"seq":206,"ms":2330459,"op":"edit"}
+{"version":199,"changes":[{"offset":593,"length":0,"text":" "}],"doc":1,"seq":207,"ms":2330955,"op":"edit"}
+{"version":200,"changes":[{"offset":594,"length":0,"text":"\"\""}],"doc":1,"seq":208,"ms":2334350,"op":"edit"}
+{"text":"#include <iostream>\n\nusing namespace std;\nvoid bubbleSort(int array[], int size)\n{\n    for (int pass = 0; pass < size - 1; pass++)\n    {\n        for (int i = 0; i < size - pass - 1; i++)\n        {\n            if (array[i] > array[i + 1])\n            {\n                // Swap\n                int temp = array[i];\n                array[i] = array[i + 1];\n                array[i + 1] = temp;\n            }\n        }\n    }\n}\nint main()\n{\n    const int size = 7;\n    int arr[] = {42, 12, 5, 18, 67, 84, 32};\n    for (int i = 0; i < size; i++)\n    {\n        cout << arr[i] << \" \";\n    }\n    cout<< \"\\\"\n\n    bubbleSort(arr, size);\n    for (int i = 0; i < size; i++)\n    {\n        cout << arr[i] << \" \";\n    }\n    cout << endl;\n}\n","version":201,"snapshot":true,"doc":1,"seq":209,"ms":2335365,"op":"edit"}
+{"version":202,"changes":[{"offset":596,"length":0,"text":"n"}],"doc":1,"seq":210,"ms":2336557,"op":"edit"}
+{"version":203,"changes":[{"offset":597,"length":0,"text":"s"}],"doc":1,"seq":211,"ms":2337077,"op":"edit"}
+{"version":204,"changes":[{"offset":598,"length":0,"text":"c"}],"doc":1,"seq":212,"ms":2337515,"op":"edit"}
+{"version":205,"changes":[{"offset":598,"length":1,"text":""}],"doc":1,"seq":213,"ms":2342156,"op":"edit"}
+{"version":206,"changes":[{"offset":598,"length":0,"text":"o"}],"doc":1,"seq":214,"ms":2342807,"op":"edit"}
+{"version":207,"changes":[{"offset":599,"length":0,"text":"r"}],"doc":1,"seq":215,"ms":2343796,"op":"edit"}
+{"version":208,"changes":[{"offset":600,"length":0,"text":"t"}],"doc":1,"seq":216,"ms":2344258,"op":"edit"}
+{"version":209,"changes":[{"offset":601,"length":0,"text":"e"}],"doc":1,"seq":217,"ms":2345130,"op":"edit"}
+{"version":210,"changes":[{"offset":602,"length":0,"text":"d"}],"doc":1,"seq":218,"ms":2345879,"op":"edit"}
+{"version":211,"changes":[{"offset":603,"length":0,"text":" "}],"doc":1,"seq":219,"ms":2347661,"op":"edit"}
+{"version":212,"changes":[{"offset":603,"length":1,"text":""}],"doc":1,"seq":220,"ms":2349009,"op":"edit"}
+{"version":213,"changes":[{"offset":603,"length":0,"text":":"}],"doc":1,"seq":221,"ms":2350010,"op":"edit"}
+{"version":214,"changes":[{"offset":604,"length":0,"text":" "}],"doc":1,"seq":222,"ms":2350358,"op":"edit"}
+{"version":215,"changes":[{"offset":605,"length":0,"text":"\\"}],"doc":1,"seq":223,"ms":2352805,"op":"edit"}
+{"version":216,"changes":[{"offset":606,"length":0,"text":"n"}],"doc":1,"seq":224,"ms":2353096,"op":"edit"}
+{"version":217,"changes":[{"offset":610,"length":0,"text":"    "},{"offset":591,"length":0,"text":" "}],"doc":1,"seq":225,"ms":2356205,"op":"edit"}
+{"doc":1,"seq":226,"ms":2356219,"op":"save"}
+{"version":218,"changes":[{"offset":609,"length":0,"text":";"}],"doc":1,"seq":227,"ms":2362828,"op":"edit"}
+{"version":219,"changes":[{"offset":616,"length":4,"text":""}],"doc":1,"seq":228,"ms":2364686,"op":"edit"}
+{"doc":1,"seq":229,"ms":2364694,"op":"save"}
+{"executionId":"285a91bc-bb23-465c-834c-c87d178daa30","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_09/bubble","confidence":2,"doc":3,"seq":230,"ms":2365428,"op":"terminal.start"}
+{"executionId":"285a91bc-bb23-465c-834c-c87d178daa30","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","data":"\u001b]633;C\u0007","doc":3,"seq":231,"ms":2365485,"op":"terminal.output"}
+{"executionId":"285a91bc-bb23-465c-834c-c87d178daa30","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","data":"42 12 5 18 67 84 32 \r\nsorted: \r\n5 12 18 32 42 67 84 \r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                          \r \r","doc":3,"seq":232,"ms":2365708,"op":"terminal.output"}
+{"executionId":"285a91bc-bb23-465c-834c-c87d178daa30","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_09/bubble","confidence":2,"exitCode":0,"doc":3,"seq":233,"ms":2365708,"op":"terminal.end"}
