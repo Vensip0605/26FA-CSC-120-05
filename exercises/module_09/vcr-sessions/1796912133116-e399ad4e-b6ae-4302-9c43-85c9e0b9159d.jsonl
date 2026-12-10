@@ -399,3 +399,4 @@
 {"executionId":"ca4eabfc-c74c-4834-9538-1c27957bed0d","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","data":"\u001b]633;C\u0007","doc":3,"seq":398,"ms":2827647,"op":"terminal.output"}
 {"executionId":"ca4eabfc-c74c-4834-9538-1c27957bed0d","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","data":"42 12 5 18 67 84 32 \r\nsorted: \r\n5 12 18 32 42 67 84 \r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                          \r \r","doc":3,"seq":399,"ms":2827873,"op":"terminal.output"}
 {"executionId":"ca4eabfc-c74c-4834-9538-1c27957bed0d","terminalId":"a987940c-ef4d-4ae6-a274-4b84cd5453e5","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/exercises/module_09/bubble","confidence":2,"exitCode":0,"doc":3,"seq":400,"ms":2827874,"op":"terminal.end"}
+{"text":"","version":1,"path":"selectionsort.cpp","snapshot":true,"doc":4,"seq":401,"ms":4213344,"op":"snap"}
