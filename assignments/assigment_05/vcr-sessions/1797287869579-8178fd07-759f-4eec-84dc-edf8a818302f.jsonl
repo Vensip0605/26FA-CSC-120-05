@@ -13,3 +13,40 @@
 {"doc":1,"seq":12,"ms":6411,"op":"save"}
 {"version":11,"changes":[{"offset":787,"length":0,"text":"\n"}],"doc":1,"seq":13,"ms":693468,"op":"edit"}
 {"version":12,"changes":[{"offset":788,"length":0,"text":"B"}],"doc":1,"seq":14,"ms":695811,"op":"edit"}
+{"version":13,"changes":[{"offset":788,"length":1,"text":""}],"doc":1,"seq":15,"ms":698019,"op":"edit"}
+{"version":14,"changes":[{"offset":788,"length":0,"text":"b"}],"doc":1,"seq":16,"ms":699254,"op":"edit"}
+{"version":15,"changes":[{"offset":789,"length":0,"text":"o"}],"doc":1,"seq":17,"ms":699712,"op":"edit"}
+{"version":16,"changes":[{"offset":790,"length":0,"text":"o"}],"doc":1,"seq":18,"ms":700365,"op":"edit"}
+{"version":17,"changes":[{"offset":791,"length":0,"text":"l"}],"doc":1,"seq":19,"ms":701700,"op":"edit"}
+{"version":18,"changes":[{"offset":792,"length":0,"text":" "}],"doc":1,"seq":20,"ms":702663,"op":"edit"}
+{"version":19,"changes":[{"offset":793,"length":0,"text":"i"}],"doc":1,"seq":21,"ms":703755,"op":"edit"}
+{"version":20,"changes":[{"offset":794,"length":0,"text":"a"}],"doc":1,"seq":22,"ms":704283,"op":"edit"}
+{"version":21,"changes":[{"offset":794,"length":1,"text":""}],"doc":1,"seq":23,"ms":705697,"op":"edit"}
+{"version":22,"changes":[{"offset":794,"length":0,"text":"s"}],"doc":1,"seq":24,"ms":706374,"op":"edit"}
+{"version":23,"changes":[{"offset":795,"length":0,"text":"v"}],"doc":1,"seq":25,"ms":707663,"op":"edit"}
+{"version":24,"changes":[{"offset":796,"length":0,"text":"a"}],"doc":1,"seq":26,"ms":708685,"op":"edit"}
+{"version":25,"changes":[{"offset":797,"length":0,"text":"l"}],"doc":1,"seq":27,"ms":710850,"op":"edit"}
+{"version":26,"changes":[{"offset":798,"length":0,"text":"i"}],"doc":1,"seq":28,"ms":711140,"op":"edit"}
+{"version":27,"changes":[{"offset":799,"length":0,"text":"d"}],"doc":1,"seq":29,"ms":713508,"op":"edit"}
+{"version":28,"changes":[{"offset":800,"length":0,"text":"B"}],"doc":1,"seq":30,"ms":718303,"op":"edit"}
+{"version":29,"changes":[{"offset":801,"length":0,"text":"i"}],"doc":1,"seq":31,"ms":720603,"op":"edit"}
+{"version":30,"changes":[{"offset":802,"length":0,"text":"n"}],"doc":1,"seq":32,"ms":720923,"op":"edit"}
+{"version":31,"changes":[{"offset":803,"length":0,"text":"a"}],"doc":1,"seq":33,"ms":721382,"op":"edit"}
+{"version":32,"changes":[{"offset":804,"length":0,"text":"r"}],"doc":1,"seq":34,"ms":721738,"op":"edit"}
+{"version":33,"changes":[{"offset":805,"length":0,"text":"y"}],"doc":1,"seq":35,"ms":722250,"op":"edit"}
+{"version":34,"changes":[{"offset":806,"length":0,"text":"()"}],"doc":1,"seq":36,"ms":724911,"op":"edit"}
+{"version":35,"changes":[{"offset":807,"length":0,"text":"s"}],"doc":1,"seq":37,"ms":726789,"op":"edit"}
+{"version":36,"changes":[{"offset":808,"length":0,"text":"t"}],"doc":1,"seq":38,"ms":727179,"op":"edit"}
+{"version":37,"changes":[{"offset":809,"length":0,"text":"r"}],"doc":1,"seq":39,"ms":727446,"op":"edit"}
+{"version":38,"changes":[{"offset":810,"length":0,"text":"i"}],"doc":1,"seq":40,"ms":727909,"op":"edit"}
+{"version":39,"changes":[{"offset":811,"length":0,"text":"n"}],"doc":1,"seq":41,"ms":728237,"op":"edit"}
+{"version":40,"changes":[{"offset":812,"length":0,"text":"g"}],"doc":1,"seq":42,"ms":728537,"op":"edit"}
+{"version":41,"changes":[{"offset":813,"length":0,"text":" "}],"doc":1,"seq":43,"ms":730662,"op":"edit"}
+{"version":42,"changes":[{"offset":814,"length":0,"text":"b"}],"doc":1,"seq":44,"ms":733527,"op":"edit"}
+{"version":43,"changes":[{"offset":815,"length":0,"text":"i"}],"doc":1,"seq":45,"ms":733874,"op":"edit"}
+{"version":44,"changes":[{"offset":816,"length":0,"text":"n"}],"doc":1,"seq":46,"ms":734256,"op":"edit"}
+{"version":45,"changes":[{"offset":817,"length":0,"text":"a"}],"doc":1,"seq":47,"ms":735371,"op":"edit"}
+{"version":46,"changes":[{"offset":818,"length":0,"text":"r"}],"doc":1,"seq":48,"ms":735783,"op":"edit"}
+{"version":47,"changes":[{"offset":819,"length":0,"text":"y"}],"doc":1,"seq":49,"ms":736132,"op":"edit"}
+{"version":48,"changes":[{"offset":821,"length":0,"text":"{}"}],"doc":1,"seq":50,"ms":739294,"op":"edit"}
+{"version":49,"changes":[{"offset":822,"length":0,"text":"\n    \n"}],"doc":1,"seq":51,"ms":739842,"op":"edit"}
