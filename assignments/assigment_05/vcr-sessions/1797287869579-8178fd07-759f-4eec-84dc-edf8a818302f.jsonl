@@ -496,3 +496,15 @@
 {"executionId":"b198b895-d1e6-48e8-bb2a-acacbc1666eb","terminalId":"6071bfd4-a7ce-4be1-baae-8065ff36d7a5","data":"\r\nBinary: 1010 \r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Exit\r\nEnter your choice (1-3): ","doc":2,"seq":495,"ms":2472806,"op":"terminal.output"}
 {"version":437,"changes":[{"offset":1815,"length":0,"text":"\n            "}],"doc":1,"seq":496,"ms":2671604,"op":"edit"}
 {"version":438,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":1828,"length":0,"text":"if (decimal < 0 || decimal > 15)\n            {\n                cout << \"Error: Decimal number must be between 0 and 15.\" << endl;\n            }"}],"doc":1,"seq":497,"ms":2673263,"op":"edit"}
+{"version":439,"changes":[{"offset":1897,"length":0,"text":"e"}],"doc":1,"seq":498,"ms":2676595,"op":"edit"}
+{"version":440,"changes":[{"offset":1897,"length":1,"text":""}],"doc":1,"seq":499,"ms":2677973,"op":"edit"}
+{"version":441,"changes":[{"offset":1971,"length":0,"text":"e"}],"doc":1,"seq":500,"ms":2679842,"op":"edit"}
+{"version":442,"changes":[{"offset":1972,"length":0,"text":"l"}],"doc":1,"seq":501,"ms":2680324,"op":"edit"}
+{"version":443,"changes":[{"offset":1973,"length":0,"text":"s"}],"doc":1,"seq":502,"ms":2680994,"op":"edit"}
+{"version":444,"changes":[{"offset":1974,"length":0,"text":"e"}],"doc":1,"seq":503,"ms":2681322,"op":"edit"}
+{"version":445,"changes":[{"offset":1873,"length":1,"text":""}],"doc":1,"seq":504,"ms":2695452,"op":"edit"}
+{"version":446,"changes":[{"offset":1873,"length":0,"text":"{"}],"doc":1,"seq":505,"ms":2697324,"op":"edit"}
+{"version":447,"changes":[{"offset":1869,"length":4,"text":""}],"doc":1,"seq":506,"ms":2700826,"op":"edit"}
+{"version":448,"changes":[{"offset":1865,"length":4,"text":""}],"doc":1,"seq":507,"ms":2701246,"op":"edit"}
+{"version":449,"changes":[{"offset":1861,"length":4,"text":""}],"doc":1,"seq":508,"ms":2701659,"op":"edit"}
+{"version":450,"changes":[{"offset":1860,"length":1,"text":""}],"doc":1,"seq":509,"ms":2702058,"op":"edit"}
