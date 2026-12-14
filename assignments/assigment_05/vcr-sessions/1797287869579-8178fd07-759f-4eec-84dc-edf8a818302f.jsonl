@@ -468,3 +468,5 @@
 {"executionId":"a12406e7-9ca7-4fa4-917a-547b3114dd53","terminalId":"6071bfd4-a7ce-4be1-baae-8065ff36d7a5","data":"1","doc":2,"seq":467,"ms":2247434,"op":"terminal.output"}
 {"executionId":"a12406e7-9ca7-4fa4-917a-547b3114dd53","terminalId":"6071bfd4-a7ce-4be1-baae-8065ff36d7a5","data":"0","doc":2,"seq":468,"ms":2248516,"op":"terminal.output"}
 {"executionId":"a12406e7-9ca7-4fa4-917a-547b3114dd53","terminalId":"6071bfd4-a7ce-4be1-baae-8065ff36d7a5","data":"\r\nDecimal: 6\r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Exit\r\nEnter your choice (1-3): ","doc":2,"seq":469,"ms":2249314,"op":"terminal.output"}
+{"version":429,"changes":[{"offset":995,"length":1,"text":""}],"doc":1,"seq":470,"ms":2329676,"op":"edit"}
+{"version":430,"changes":[{"offset":995,"length":0,"text":"m"}],"doc":1,"seq":471,"ms":2330677,"op":"edit"}
