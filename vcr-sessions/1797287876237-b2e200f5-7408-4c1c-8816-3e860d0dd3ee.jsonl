@@ -93,3 +93,4 @@
 {"executionId":"7931cc99-7729-4c91-94b5-bc081173f2a8","exitCode":0,"doc":1,"seq":92,"ms":6331383,"op":"task.processEnd"}
 {"executionId":"7931cc99-7729-4c91-94b5-bc081173f2a8","doc":1,"seq":93,"ms":6331385,"op":"task.end"}
 {"executionId":"ad533095-bfa4-42ba-819a-01b1d6f094bd","name":"C/C++: g++ build and debug active file","type":"cppdbg","noDebug":true,"doc":1,"seq":94,"ms":6331400,"op":"debug.start"}
+{"executionId":"ad533095-bfa4-42ba-819a-01b1d6f094bd","doc":1,"seq":95,"ms":6555111,"op":"debug.end"}
