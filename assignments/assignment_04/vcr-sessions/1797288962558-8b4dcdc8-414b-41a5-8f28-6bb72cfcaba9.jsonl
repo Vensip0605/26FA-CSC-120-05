@@ -21,3 +21,17 @@
 {"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"\b \b","doc":2,"seq":20,"ms":4041080,"op":"terminal.output"}
 {"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"\b \b","doc":2,"seq":21,"ms":4041393,"op":"terminal.output"}
 {"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"\b \b","doc":2,"seq":22,"ms":4041710,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"\b \b","doc":2,"seq":23,"ms":4042013,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"1","doc":2,"seq":24,"ms":4042770,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"\r\nEnter a binary number: ","doc":2,"seq":25,"ms":4043596,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"1","doc":2,"seq":26,"ms":4045833,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"1","doc":2,"seq":27,"ms":4046481,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"0","doc":2,"seq":28,"ms":4047376,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"\r\nDecimal : 6\r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Exit\r\nEnter your choice : ","doc":2,"seq":29,"ms":4048061,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"1","doc":2,"seq":30,"ms":4060946,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"\r\nEnter a binary number: ","doc":2,"seq":31,"ms":4061719,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"1","doc":2,"seq":32,"ms":4063037,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"2","doc":2,"seq":33,"ms":4063979,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"3","doc":2,"seq":34,"ms":4064669,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"1","doc":2,"seq":35,"ms":4067052,"op":"terminal.output"}
+{"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"\r\nError : 1231 is not a valid binary number. \r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Exit\r\nEnter your choice : ","doc":2,"seq":36,"ms":4067929,"op":"terminal.output"}
