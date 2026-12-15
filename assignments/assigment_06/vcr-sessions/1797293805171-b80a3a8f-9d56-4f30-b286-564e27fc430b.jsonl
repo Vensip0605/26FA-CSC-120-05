@@ -270,3 +270,8 @@
 {"executionId":"d5790137-e32a-4ac5-80d4-90f1e65d1f40","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\r\nThank you for using the Number Converter!\r\n=========== Number Converter ==========\r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Display Conversion History\r\n4. Quit\r\n=====================================\r\nEnter your choice (1-4): ","doc":1,"seq":269,"ms":3675471,"op":"terminal.output"}
 {"executionId":"d5790137-e32a-4ac5-80d4-90f1e65d1f40","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\r\n","doc":1,"seq":270,"ms":3675893,"op":"terminal.output"}
 {"executionId":"d5790137-e32a-4ac5-80d4-90f1e65d1f40","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\r\n","doc":1,"seq":271,"ms":3676110,"op":"terminal.output"}
+{"version":248,"changes":[{"offset":2538,"length":4,"text":""}],"doc":2,"seq":272,"ms":3714385,"op":"edit"}
+{"version":249,"changes":[{"offset":2537,"length":1,"text":""}],"doc":2,"seq":273,"ms":3715910,"op":"edit"}
+{"version":250,"changes":[{"offset":2537,"length":0,"text":"4"}],"doc":2,"seq":274,"ms":3718200,"op":"edit"}
+{"version":251,"changes":[{"offset":2538,"length":0,"text":")"}],"doc":2,"seq":275,"ms":3720791,"op":"edit"}
+{"version":252,"changes":[{"offset":2539,"length":0,"text":";"}],"doc":2,"seq":276,"ms":3723336,"op":"edit"}
