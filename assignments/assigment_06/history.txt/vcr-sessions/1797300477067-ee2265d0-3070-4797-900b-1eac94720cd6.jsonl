@@ -1,0 +1,3 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"assignments/assigment_06/history.txt","startedAt":"2026-12-15T02:07:57.068Z","attemptId":"8449b29b-8cb8-48ff-9f43-71f683e7c0a4","segmentId":"141968b1-057e-403f-988a-006f8e8e39b7","sourceWindowId":"5bdaa309-0ee8-492b-9b99-3d2f7609153e","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-123,"op":"source.context"}
+{"source":"watcher","path":".","doc":1,"seq":2,"ms":-123,"op":"fs.create"}

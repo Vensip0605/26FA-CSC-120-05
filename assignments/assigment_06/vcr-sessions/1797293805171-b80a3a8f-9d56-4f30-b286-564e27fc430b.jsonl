@@ -454,3 +454,27 @@
 {"version":413,"changes":[{"offset":2183,"length":1,"text":""}],"doc":2,"seq":453,"ms":6617817,"op":"edit"}
 {"version":414,"changes":[{"offset":2182,"length":1,"text":""}],"doc":2,"seq":454,"ms":6618133,"op":"edit"}
 {"version":415,"changes":[{"offset":2182,"length":1,"text":""}],"doc":2,"seq":455,"ms":6620184,"op":"edit"}
+{"version":416,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":2222,"length":0,"text":" to_string(decimal)"}],"doc":2,"seq":456,"ms":6629873,"op":"edit"}
+{"doc":2,"seq":457,"ms":6635334,"op":"save"}
+{"version":417,"changes":[{"offset":2241,"length":1,"text":""}],"doc":2,"seq":458,"ms":6650722,"op":"edit"}
+{"version":418,"changes":[{"offset":2241,"length":0,"text":")"}],"doc":2,"seq":459,"ms":6652993,"op":"edit"}
+{"version":419,"changes":[{"offset":2222,"length":1,"text":""}],"doc":2,"seq":460,"ms":6655215,"op":"edit"}
+{"doc":2,"seq":461,"ms":6655225,"op":"save"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_06/functions","confidence":2,"doc":1,"seq":462,"ms":6656049,"op":"terminal.start"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\u001b]633;C\u0007","doc":1,"seq":463,"ms":6656101,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"=========== Number Converter ==========\r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Display Conversion History\r\n4. Quit\r\n=====================================\r\nEnter your choice (1-4): ","doc":1,"seq":464,"ms":6656512,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"1","doc":1,"seq":465,"ms":6659801,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\r\nEnter a binary number: ","doc":1,"seq":466,"ms":6660674,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"1","doc":1,"seq":467,"ms":6662451,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"1","doc":1,"seq":468,"ms":6662880,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\b \b","doc":1,"seq":469,"ms":6664413,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"0","doc":1,"seq":470,"ms":6665637,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"2","doc":1,"seq":471,"ms":6666069,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"1","doc":1,"seq":472,"ms":6666433,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\b \b","doc":1,"seq":473,"ms":6667103,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\b \b","doc":1,"seq":474,"ms":6667551,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"1","doc":1,"seq":475,"ms":6668317,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"1","doc":1,"seq":476,"ms":6668596,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"]","doc":1,"seq":477,"ms":6669557,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\b \b","doc":1,"seq":478,"ms":6670899,"op":"terminal.output"}
+{"executionId":"1dce6b81-44cd-4125-919e-76bc3fe97368","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\r\nDecimal: 11\r\n=========== Number Converter ==========\r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Display Conversion History\r\n4. Quit\r\n=====================================\r\nEnter your choice (1-4): ","doc":1,"seq":479,"ms":6671690,"op":"terminal.output"}
