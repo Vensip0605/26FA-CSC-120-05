@@ -59,3 +59,10 @@
 {"version":55,"changes":[{"offset":271,"length":1,"text":""}],"doc":2,"seq":58,"ms":146859,"op":"edit"}
 {"version":56,"changes":[{"offset":271,"length":0,"text":"4"}],"doc":2,"seq":59,"ms":147940,"op":"edit"}
 {"version":57,"changes":[{"offset":272,"length":0,"text":"."}],"doc":2,"seq":60,"ms":148988,"op":"edit"}
+{"version":58,"changes":[{"offset":273,"length":0,"text":"O"}],"doc":2,"seq":61,"ms":168995,"op":"edit"}
+{"version":59,"changes":[{"offset":273,"length":1,"text":""}],"doc":2,"seq":62,"ms":170112,"op":"edit"}
+{"version":60,"changes":[{"offset":273,"length":0,"text":"Q"}],"doc":2,"seq":63,"ms":171163,"op":"edit"}
+{"version":61,"changes":[{"offset":274,"length":0,"text":"u"}],"doc":2,"seq":64,"ms":173196,"op":"edit"}
+{"version":62,"changes":[{"offset":275,"length":0,"text":"i"}],"doc":2,"seq":65,"ms":173765,"op":"edit"}
+{"version":63,"changes":[{"offset":276,"length":0,"text":"t"}],"doc":2,"seq":66,"ms":174163,"op":"edit"}
+{"version":64,"changes":[{"offset":273,"length":0,"text":" "}],"doc":2,"seq":67,"ms":180786,"op":"edit"}
