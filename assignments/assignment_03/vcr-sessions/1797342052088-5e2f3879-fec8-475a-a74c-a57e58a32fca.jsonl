@@ -25,3 +25,4 @@
 {"executionId":"6d24db9c-6aae-4e47-8c7b-1d672443cf29","terminalId":"a8f0e739-a7ff-4ed9-add0-c0f071444d27","data":"0","doc":2,"seq":24,"ms":533321,"op":"terminal.output"}
 {"executionId":"6d24db9c-6aae-4e47-8c7b-1d672443cf29","terminalId":"a8f0e739-a7ff-4ed9-add0-c0f071444d27","data":"\r\nThe binary equivalent of 10 is 1010.\r\nProgram finished.\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":2,"seq":25,"ms":534974,"op":"terminal.output"}
 {"executionId":"6d24db9c-6aae-4e47-8c7b-1d672443cf29","terminalId":"a8f0e739-a7ff-4ed9-add0-c0f071444d27","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assignment_03/base","confidence":2,"exitCode":0,"doc":2,"seq":26,"ms":534974,"op":"terminal.end"}
+{"doc":1,"seq":27,"ms":1051708,"op":"close"}
