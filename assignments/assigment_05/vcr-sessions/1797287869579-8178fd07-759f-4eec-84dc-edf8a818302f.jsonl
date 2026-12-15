@@ -573,3 +573,5 @@
 {"version":466,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":38,"length":0,"text":"#include <fstream>"}],"doc":1,"seq":572,"ms":10091500,"op":"edit"}
 {"version":467,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":1163,"length":0,"text":"void saveConversionHistory("}],"doc":1,"seq":573,"ms":10410326,"op":"edit"}
 {"version":468,"changes":[{"offset":1190,"length":0,"text":")"}],"doc":1,"seq":574,"ms":10412825,"op":"edit"}
+{"version":469,"changes":[{"offset":1190,"length":1,"text":""}],"doc":1,"seq":575,"ms":10516138,"op":"edit"}
+{"version":470,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":1190,"length":0,"text":"string conversionType,\n                           string originalInput,\n                           string result);"}],"doc":1,"seq":576,"ms":10517804,"op":"edit"}
