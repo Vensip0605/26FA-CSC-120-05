@@ -198,3 +198,13 @@
 {"version":193,"changes":[{"offset":469,"length":0,"text":"4"}],"doc":2,"seq":197,"ms":3157461,"op":"edit"}
 {"version":194,"changes":[{"offset":1333,"length":0,"text":"    "}],"doc":2,"seq":198,"ms":3165295,"op":"edit"}
 {"doc":2,"seq":199,"ms":3165304,"op":"save"}
+{"version":195,"changes":[{"offset":1303,"length":29,"text":"n"}],"doc":2,"seq":200,"ms":3185938,"op":"edit"}
+{"version":196,"changes":[{"offset":1303,"length":1,"text":""}],"doc":2,"seq":201,"ms":3187719,"op":"edit"}
+{"version":197,"changes":[{"offset":1304,"length":4,"text":""}],"doc":2,"seq":202,"ms":3189505,"op":"edit"}
+{"doc":2,"seq":203,"ms":3189521,"op":"save"}
+{"executionId":"bf0ccc1d-2242-4f76-9a13-8482ccf48748","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_06/functions","confidence":2,"doc":1,"seq":204,"ms":3190369,"op":"terminal.start"}
+{"executionId":"bf0ccc1d-2242-4f76-9a13-8482ccf48748","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\u001b]633;C\u0007","doc":1,"seq":205,"ms":3190419,"op":"terminal.output"}
+{"executionId":"bf0ccc1d-2242-4f76-9a13-8482ccf48748","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"=========== Number Converter ==========\r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Display Conversion History\r\n4. Quit\r\n=====================================\r\nEnter your choice (1-4): ","doc":1,"seq":206,"ms":3190808,"op":"terminal.output"}
+{"executionId":"bf0ccc1d-2242-4f76-9a13-8482ccf48748","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"3","doc":1,"seq":207,"ms":3194966,"op":"terminal.output"}
+{"executionId":"bf0ccc1d-2242-4f76-9a13-8482ccf48748","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\r\nGoodbye!\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                          \r \r","doc":1,"seq":208,"ms":3195823,"op":"terminal.output"}
+{"executionId":"bf0ccc1d-2242-4f76-9a13-8482ccf48748","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_06/functions","confidence":2,"exitCode":0,"doc":1,"seq":209,"ms":3195824,"op":"terminal.end"}
