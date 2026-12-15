@@ -571,3 +571,5 @@
 {"doc":1,"seq":570,"ms":5964775,"op":"save"}
 {"version":465,"changes":[{"offset":37,"length":0,"text":"\n"}],"doc":1,"seq":571,"ms":10089963,"op":"edit"}
 {"version":466,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":38,"length":0,"text":"#include <fstream>"}],"doc":1,"seq":572,"ms":10091500,"op":"edit"}
+{"version":467,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":1163,"length":0,"text":"void saveConversionHistory("}],"doc":1,"seq":573,"ms":10410326,"op":"edit"}
+{"version":468,"changes":[{"offset":1190,"length":0,"text":")"}],"doc":1,"seq":574,"ms":10412825,"op":"edit"}
