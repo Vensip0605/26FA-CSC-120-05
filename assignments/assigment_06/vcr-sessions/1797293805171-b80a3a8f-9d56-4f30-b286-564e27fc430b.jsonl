@@ -275,3 +275,15 @@
 {"version":250,"changes":[{"offset":2537,"length":0,"text":"4"}],"doc":2,"seq":274,"ms":3718200,"op":"edit"}
 {"version":251,"changes":[{"offset":2538,"length":0,"text":")"}],"doc":2,"seq":275,"ms":3720791,"op":"edit"}
 {"version":252,"changes":[{"offset":2539,"length":0,"text":";"}],"doc":2,"seq":276,"ms":3723336,"op":"edit"}
+{"doc":2,"seq":277,"ms":3843054,"op":"save"}
+{"version":253,"changes":[{"offset":2540,"length":0,"text":"\n    "}],"doc":2,"seq":278,"ms":3849634,"op":"edit"}
+{"version":254,"changes":[{"offset":2541,"length":4,"text":"}"}],"doc":2,"seq":279,"ms":3851302,"op":"edit"}
+{"doc":2,"seq":280,"ms":3853802,"op":"save"}
+{"executionId":"d5790137-e32a-4ac5-80d4-90f1e65d1f40","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"^C\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                          \r \r","doc":1,"seq":281,"ms":3854471,"op":"terminal.output"}
+{"executionId":"d5790137-e32a-4ac5-80d4-90f1e65d1f40","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_06/functions","confidence":2,"exitCode":130,"doc":1,"seq":282,"ms":3854472,"op":"terminal.end"}
+{"executionId":"c4ecca17-7479-46f6-be8c-caf5993c82d2","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_06/functions","confidence":2,"doc":1,"seq":283,"ms":3854622,"op":"terminal.start"}
+{"executionId":"c4ecca17-7479-46f6-be8c-caf5993c82d2","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\u001b]633;C\u0007","doc":1,"seq":284,"ms":3854674,"op":"terminal.output"}
+{"executionId":"c4ecca17-7479-46f6-be8c-caf5993c82d2","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"=========== Number Converter ==========\r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Display Conversion History\r\n4. Quit\r\n=====================================\r\nEnter your choice (1-4): ","doc":1,"seq":285,"ms":3855093,"op":"terminal.output"}
+{"executionId":"c4ecca17-7479-46f6-be8c-caf5993c82d2","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"4","doc":1,"seq":286,"ms":3857029,"op":"terminal.output"}
+{"executionId":"c4ecca17-7479-46f6-be8c-caf5993c82d2","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","data":"\r\nThank you for using the Number Converter!\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                                          \r \r","doc":1,"seq":287,"ms":3857769,"op":"terminal.output"}
+{"executionId":"c4ecca17-7479-46f6-be8c-caf5993c82d2","terminalId":"c7f2a254-86aa-4b67-a6ea-77f3a79f55bd","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_06/functions","confidence":2,"exitCode":0,"doc":1,"seq":288,"ms":3857770,"op":"terminal.end"}
