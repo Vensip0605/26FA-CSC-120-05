@@ -1,0 +1,5 @@
+{"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"assignments/assigment_06","startedAt":"2026-12-15T00:16:45.173Z","attemptId":"5e82ca40-6a80-4d5a-8ed1-b5ea82ae3d43","segmentId":"67f43245-059d-4b3c-a1a8-405ac16a671c","sourceWindowId":"5bdaa309-0ee8-492b-9b99-3d2f7609153e","seq":0,"ms":0,"op":"session"}
+{"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-14295,"op":"source.context"}
+{"source":"workspace","path":".","doc":1,"seq":2,"ms":-14295,"op":"fs.create"}
+{"source":"watcher","doc":1,"seq":3,"ms":-14214,"op":"fs.create"}
+{"text":"","version":1,"path":"functions.cpp","snapshot":true,"doc":2,"seq":4,"ms":20833,"op":"snap"}
