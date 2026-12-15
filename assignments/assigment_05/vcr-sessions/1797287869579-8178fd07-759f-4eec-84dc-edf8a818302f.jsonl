@@ -569,3 +569,5 @@
 {"executionId":"c9aad728-1edf-422c-93a6-82ac668d6cd8","terminalId":"6071bfd4-a7ce-4be1-baae-8065ff36d7a5","data":"\r\nGoodbye!\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":2,"seq":568,"ms":5269659,"op":"terminal.output"}
 {"executionId":"c9aad728-1edf-422c-93a6-82ac668d6cd8","terminalId":"6071bfd4-a7ce-4be1-baae-8065ff36d7a5","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_05/baseconverter","confidence":2,"exitCode":0,"doc":2,"seq":569,"ms":5269660,"op":"terminal.end"}
 {"doc":1,"seq":570,"ms":5964775,"op":"save"}
+{"version":465,"changes":[{"offset":37,"length":0,"text":"\n"}],"doc":1,"seq":571,"ms":10089963,"op":"edit"}
+{"version":466,"paste":{"correlation":"candidate","origin":"unknown"},"changes":[{"offset":38,"length":0,"text":"#include <fstream>"}],"doc":1,"seq":572,"ms":10091500,"op":"edit"}
