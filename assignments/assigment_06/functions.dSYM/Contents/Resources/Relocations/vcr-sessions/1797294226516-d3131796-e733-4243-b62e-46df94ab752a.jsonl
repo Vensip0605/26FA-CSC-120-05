@@ -1,3 +1,4 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"assignments/assigment_06/functions.dSYM/Contents/Resources/Relocations","startedAt":"2026-12-15T00:23:46.516Z","attemptId":"899e3152-c0cc-46b1-b67e-069c676d3dd4","segmentId":"51d151c0-9748-4de6-8d6f-ec96b4a1b6ea","sourceWindowId":"5bdaa309-0ee8-492b-9b99-3d2f7609153e","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-18329,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-18329,"op":"fs.create"}
+{"seq":3,"ms":6563270,"op":"end"}

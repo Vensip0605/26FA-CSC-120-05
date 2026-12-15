@@ -2,3 +2,4 @@
 {"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-187,"op":"source.context"}
 {"text":"#include <iostream>\nusing namespace std;\nint main()\n{\n    const int NUM_DAYS = 5;\n    const int NUM_PRODUCTS = 5;\n    int product_sales[NUM_DAYS][NUM_PRODUCTS]{\n        (2, 7, 9, 6, 4),\n        (6, 1, 8, 9, 4),\n        (4, 3, 7, 2, 9),\n        (9, 9, 0, 3, 1),\n        (6, 2, 7, 4, 1),\n    };\n    int totalsales = 0;\n    for (int i = 0; i < NUM_PRODUCTS; i++)\n    {\n        for (int j = 0; j < NUM_DAYS; j++)\n        {\n            totalsales += product_sales[i][j];\n        }\n    }\n}\n","version":1,"path":"2darray.cpp","snapshot":true,"doc":1,"seq":2,"ms":-187,"op":"snap"}
 {"doc":1,"seq":3,"ms":49300,"op":"close"}
+{"seq":4,"ms":3006035,"op":"end"}

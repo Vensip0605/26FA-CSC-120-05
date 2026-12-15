@@ -35,3 +35,4 @@
 {"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"3","doc":2,"seq":34,"ms":4064669,"op":"terminal.output"}
 {"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"1","doc":2,"seq":35,"ms":4067052,"op":"terminal.output"}
 {"executionId":"0483444f-0ee9-4eb2-91d9-d12cb8d3b0fa","terminalId":"b421dbaa-a21d-4b6b-a196-2999e91a6589","data":"\r\nError : 1231 is not a valid binary number. \r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Exit\r\nEnter your choice : ","doc":2,"seq":36,"ms":4067929,"op":"terminal.output"}
+{"seq":37,"ms":11827228,"op":"end"}

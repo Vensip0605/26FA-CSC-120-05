@@ -1,3 +1,4 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"assignments/assigment_06/functions.dSYM/Contents/Resources/Relocations/aarch64","startedAt":"2026-12-15T00:23:46.619Z","attemptId":"a52fbd9b-de24-41d3-b456-ea8861e66655","segmentId":"10d41225-d1b2-47b6-ae88-c92f9e58950f","sourceWindowId":"5bdaa309-0ee8-492b-9b99-3d2f7609153e","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"799376c28a1f5e0c192e7c5e62b362581a3d9427","seq":1,"ms":-18432,"op":"source.context"}
 {"source":"watcher","path":".","doc":1,"seq":2,"ms":-18432,"op":"fs.create"}
+{"seq":3,"ms":6563167,"op":"end"}

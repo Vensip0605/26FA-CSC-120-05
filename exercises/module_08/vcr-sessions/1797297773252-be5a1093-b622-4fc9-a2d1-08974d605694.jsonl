@@ -6,3 +6,4 @@
 {"doc":2,"seq":5,"ms":7795,"op":"close"}
 {"text":"#include <iostream>\nusing namespace std;\n\nint main()\n{\n    int score[5];\n    score[0] = 75;\n    score[1] = 88;\n    score[2] = 32;\n    score[3] = 92;\n    score[4] = 67;\n    int maxscore = score[0];\n    cout << maxscore << \"\\n\";\n    for (int i = 1; i < 5; i++)\n    {\n        if (maxscore < score[i])\n        {\n            maxscore = score[i];\n        }\n    }\n    cout << \"maxscore = \" << maxscore << endl;\n}\n","version":1,"path":"arrays.cpp","snapshot":true,"doc":4,"seq":6,"ms":7812,"op":"snap"}
 {"doc":4,"seq":7,"ms":168344,"op":"close"}
+{"seq":8,"ms":3016534,"op":"end"}
