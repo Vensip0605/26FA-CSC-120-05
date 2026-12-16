@@ -301,3 +301,5 @@
 {"version":295,"changes":[{"offset":2001,"length":0,"text":" "}],"doc":1,"seq":300,"ms":763076,"op":"edit"}
 {"version":296,"changes":[{"offset":2002,"length":0,"text":" "}],"doc":1,"seq":301,"ms":763308,"op":"edit"}
 {"version":297,"changes":[{"offset":2003,"length":0,"text":" "}],"doc":1,"seq":302,"ms":763542,"op":"edit"}
+{"version":298,"changes":[{"offset":2004,"length":0,"text":"a"}],"doc":1,"seq":303,"ms":1145801,"op":"edit"}
+{"version":299,"changes":[{"offset":2004,"length":1,"text":""}],"doc":1,"seq":304,"ms":1147791,"op":"edit"}
