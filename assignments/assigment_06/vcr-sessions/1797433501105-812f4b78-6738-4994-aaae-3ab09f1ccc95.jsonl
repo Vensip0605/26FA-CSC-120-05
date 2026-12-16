@@ -1,3 +1,41 @@
 {"version":1,"vcrVersion":"0.0.10","courseId":"26FA-CSC-120-05","folder":"assignments/assigment_06","startedAt":"2026-12-16T15:05:01.105Z","attemptId":"5e82ca40-6a80-4d5a-8ed1-b5ea82ae3d43","segmentId":"ba302187-b87e-47a1-a13b-c5c689ea1d02","sourceWindowId":"f210ab70-0ce6-4993-b34c-3b27b34b72f1","seq":0,"ms":0,"op":"session"}
 {"branch":"main","commit":"59bd66e978837e21067de7841666ac2011e055c0","seq":1,"ms":-3099,"op":"source.context"}
 {"text":"#include <iostream>\n#include <string>\n#include <fstream>\nusing namespace std;\n\nvoid showMenu()\n{\n    cout << \"=========== Number Converter ==========\\n\";\n    cout << \"Base Conversion program\\n\";\n    cout << \"1. Convert Binary to Decimal\\n\";\n    cout << \"2. Convert Decimal to Binary\\n\";\n    cout << \"3. Display Conversion History\\n\";\n    cout << \"4. Quit\\n\";\n    cout << \"=====================================\\n\";\n}\nint getMenuChoice()\n{\n    int choice;\n    cout << \"Enter your choice (1-4): \";\n    cin >> choice;\n    while (choice < 1 || choice > 4)\n    {\n        cout << \"Invalid choice.Enter your choice (1-3): \";\n        cin >> choice;\n    }\n    return choice;\n}\nbool isvalidBinary(string binary)\n{\n    if (binary.length() == 0)\n        return false;\n    for (int i = 0; i < binary.length(); i++)\n    {\n        if (binary[i] != '0' && binary[i] != '1')\n            return false;\n    }\n    return true;\n}\nint binaryToDecimal(string binary)\n{\n    int decimal = 0;\n    for (int i = 0; i < binary.length(); i++)\n    {\n        decimal = decimal * 2 + (binary[i] - '0');\n    }\n\n    return decimal;\n}\nstring decimalToBinary(int decimal)\n{\n    string binary = \" \";\n    int temp = decimal;\n    for (int i = 0; i < 4; i++)\n    {\n        binary = to_string(temp % 2) + binary;\n        temp = temp / 2;\n    }\n    return binary;\n}\nvoid saveConversionHistory(string conversionType,\n                           string originalInput,\n                           string result)\n{\n    ofstream file(\"history.txt\", ios::app);\n    if (file.is_open())\n    {\n        file << conversionType << \": \";\n        file << originalInput << \" = \";\n        file << result << endl;\n        file.close();\n    }\n}\nvoid displayConversionHistory()\n{\n    ifstream file(\"history.txt\");\n    if\n}\n\nint main()\n{\n    int choice;\n    do\n    {\n        showMenu();\n        choice = getMenuChoice();\n\n        if (choice == 1)\n        {\n            string binary;\n            cout << \"Enter a binary number: \";\n            cin >> binary;\n            if (isvalidBinary(binary))\n            {\n                int decimal = binaryToDecimal(binary);\n                cout << \"Decimal: \" << decimal << endl;\n                saveConversionHistory(\"Binary to Decimal\",\n                                      binary,\n                                      to_string(decimal));\n            }\n            else\n            {\n                cout << \"Invalid binary number\" << endl;\n            }\n        }\n        else if (choice == 2)\n        {\n            int decimal;\n            cout << \"Enter a decimal number (0-15): \";\n            cin >> decimal;\n            if (decimal < 0 || decimal > 15)\n            {\n                cout << \"Error: Decimal number must be between 0 and 15.\" << endl;\n            }\n            else\n            {\n                string binary = decimalToBinary(decimal);\n                cout << \"Binary: \" << binary << endl;\n                saveConversionHistory(\"Decimal to Binary\",\n                                      to_string(decimal),\n                                      binary);\n            }\n        }\n        else if (choice == 4)\n        {\n            cout << \"Thank you for using the Number Converter!\" << endl;\n        }\n\n        else\n        {\n            cout << \"Error: Invalid menu choice.\" << endl;\n        }\n    } while (choice != 4);\n}\n","version":1,"path":"functions.cpp","snapshot":true,"doc":1,"seq":2,"ms":-3099,"op":"snap"}
+{"version":2,"changes":[{"offset":1754,"length":1,"text":""}],"doc":1,"seq":3,"ms":331084,"op":"edit"}
+{"version":3,"changes":[{"offset":1753,"length":1,"text":""}],"doc":1,"seq":4,"ms":331836,"op":"edit"}
+{"version":4,"changes":[{"offset":1753,"length":0,"text":"S"}],"doc":1,"seq":5,"ms":334114,"op":"edit"}
+{"version":5,"changes":[{"offset":1753,"length":1,"text":""}],"doc":1,"seq":6,"ms":335320,"op":"edit"}
+{"version":6,"changes":[{"offset":1753,"length":0,"text":"s"}],"doc":1,"seq":7,"ms":335998,"op":"edit"}
+{"version":7,"changes":[{"offset":1754,"length":0,"text":"t"}],"doc":1,"seq":8,"ms":336681,"op":"edit"}
+{"version":8,"changes":[{"offset":1755,"length":0,"text":"r"}],"doc":1,"seq":9,"ms":336959,"op":"edit"}
+{"version":9,"changes":[{"offset":1756,"length":0,"text":"i"}],"doc":1,"seq":10,"ms":337390,"op":"edit"}
+{"version":10,"changes":[{"offset":1757,"length":0,"text":"n"}],"doc":1,"seq":11,"ms":337738,"op":"edit"}
+{"version":11,"changes":[{"offset":1758,"length":0,"text":"g"}],"doc":1,"seq":12,"ms":338221,"op":"edit"}
+{"version":12,"changes":[{"offset":1759,"length":0,"text":" "}],"doc":1,"seq":13,"ms":339782,"op":"edit"}
+{"version":13,"changes":[{"offset":1760,"length":0,"text":"l"}],"doc":1,"seq":14,"ms":340338,"op":"edit"}
+{"version":14,"changes":[{"offset":1761,"length":0,"text":"i"}],"doc":1,"seq":15,"ms":340649,"op":"edit"}
+{"version":15,"changes":[{"offset":1762,"length":0,"text":"n"}],"doc":1,"seq":16,"ms":340980,"op":"edit"}
+{"version":16,"changes":[{"offset":1763,"length":0,"text":"e"}],"doc":1,"seq":17,"ms":341468,"op":"edit"}
+{"version":17,"changes":[{"offset":1764,"length":0,"text":" "}],"doc":1,"seq":18,"ms":342009,"op":"edit"}
+{"version":18,"changes":[{"offset":1764,"length":1,"text":""}],"doc":1,"seq":19,"ms":343079,"op":"edit"}
+{"version":19,"changes":[{"offset":1764,"length":0,"text":";"}],"doc":1,"seq":20,"ms":344882,"op":"edit"}
+{"version":20,"changes":[{"offset":1765,"length":0,"text":" "}],"doc":1,"seq":21,"ms":345936,"op":"edit"}
+{"version":21,"changes":[{"offset":1766,"length":0,"text":"b"}],"doc":1,"seq":22,"ms":346274,"op":"edit"}
+{"version":22,"changes":[{"offset":1767,"length":0,"text":"o"}],"doc":1,"seq":23,"ms":346830,"op":"edit"}
+{"version":23,"changes":[{"offset":1768,"length":0,"text":"o"}],"doc":1,"seq":24,"ms":346998,"op":"edit"}
+{"version":24,"changes":[{"offset":1768,"length":1,"text":""}],"doc":1,"seq":25,"ms":348255,"op":"edit"}
+{"version":25,"changes":[{"offset":1767,"length":1,"text":""}],"doc":1,"seq":26,"ms":348554,"op":"edit"}
+{"version":26,"changes":[{"offset":1766,"length":1,"text":""}],"doc":1,"seq":27,"ms":348949,"op":"edit"}
+{"version":27,"changes":[{"offset":1765,"length":1,"text":""}],"doc":1,"seq":28,"ms":349328,"op":"edit"}
+{"version":28,"changes":[{"offset":1765,"length":0,"text":"\n    "}],"doc":1,"seq":29,"ms":349991,"op":"edit"}
+{"version":29,"changes":[{"offset":1770,"length":0,"text":"b"}],"doc":1,"seq":30,"ms":351213,"op":"edit"}
+{"version":30,"changes":[{"offset":1771,"length":0,"text":"o"}],"doc":1,"seq":31,"ms":351595,"op":"edit"}
+{"version":31,"changes":[{"offset":1772,"length":0,"text":"o"}],"doc":1,"seq":32,"ms":351927,"op":"edit"}
+{"version":32,"changes":[{"offset":1773,"length":0,"text":"l"}],"doc":1,"seq":33,"ms":352614,"op":"edit"}
+{"version":33,"changes":[{"offset":1774,"length":0,"text":" "}],"doc":1,"seq":34,"ms":353227,"op":"edit"}
+{"version":34,"changes":[{"offset":1775,"length":0,"text":"f"}],"doc":1,"seq":35,"ms":353930,"op":"edit"}
+{"version":35,"changes":[{"offset":1776,"length":0,"text":"o"}],"doc":1,"seq":36,"ms":354429,"op":"edit"}
+{"version":36,"changes":[{"offset":1777,"length":0,"text":"u"}],"doc":1,"seq":37,"ms":354812,"op":"edit"}
+{"version":37,"changes":[{"offset":1778,"length":0,"text":"n"}],"doc":1,"seq":38,"ms":355195,"op":"edit"}
+{"version":38,"changes":[{"offset":1779,"length":0,"text":"d"}],"doc":1,"seq":39,"ms":355790,"op":"edit"}
+{"version":39,"changes":[{"offset":1780,"length":0,"text":" "}],"doc":1,"seq":40,"ms":356223,"op":"edit"}
