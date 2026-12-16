@@ -546,3 +546,31 @@
 {"executionId":"dd964e15-5517-494a-83f9-79167b644616","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"5","doc":2,"seq":545,"ms":3557856,"op":"terminal.output"}
 {"executionId":"dd964e15-5517-494a-83f9-79167b644616","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"\r\nBinary equivalent: 11001 \r\n=========== Number Converter ==========\r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Display Conversion History\r\n4. Quit\r\n=====================================\r\nEnter your choice (1-4): ","doc":2,"seq":546,"ms":3558436,"op":"terminal.output"}
 {"version":2,"changes":[{"offset":119,"length":0,"text":"Decimal to Binary: 25 = 11001 \n"}],"doc":3,"seq":547,"ms":3558906,"op":"edit"}
+{"version":482,"changes":[{"offset":2941,"length":1,"text":""}],"doc":1,"seq":548,"ms":3568535,"op":"edit"}
+{"version":483,"changes":[{"offset":2940,"length":1,"text":""}],"doc":1,"seq":549,"ms":3568899,"op":"edit"}
+{"version":484,"changes":[{"offset":2939,"length":1,"text":""}],"doc":1,"seq":550,"ms":3569422,"op":"edit"}
+{"version":485,"changes":[{"offset":2939,"length":1,"text":""}],"doc":1,"seq":551,"ms":3587153,"op":"edit"}
+{"version":486,"changes":[{"offset":2938,"length":1,"text":""}],"doc":1,"seq":552,"ms":3587543,"op":"edit"}
+{"version":487,"changes":[{"offset":2937,"length":1,"text":""}],"doc":1,"seq":553,"ms":3587934,"op":"edit"}
+{"doc":1,"seq":554,"ms":3591048,"op":"save"}
+{"executionId":"dd964e15-5517-494a-83f9-79167b644616","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"^C\r\n\u001b[1m\u001b[7m%\u001b[27m\u001b[1m\u001b[0m                                                \r \r","doc":2,"seq":555,"ms":3591756,"op":"terminal.output"}
+{"executionId":"dd964e15-5517-494a-83f9-79167b644616","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_06/functions","confidence":2,"exitCode":130,"doc":2,"seq":556,"ms":3591757,"op":"terminal.end"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","commandLine":"/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_06/functions","confidence":2,"doc":2,"seq":557,"ms":3591907,"op":"terminal.start"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"\u001b]633;C\u0007","doc":2,"seq":558,"ms":3591958,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"=========== Number Converter ==========\r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Display Conversion History\r\n4. Quit\r\n=====================================\r\nEnter your choice (1-4): ","doc":2,"seq":559,"ms":3592344,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"2","doc":2,"seq":560,"ms":3595572,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"\r\nEnter a decimal number : ","doc":2,"seq":561,"ms":3596162,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"2","doc":2,"seq":562,"ms":3597642,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"5","doc":2,"seq":563,"ms":3598343,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"\r\nBinary equivalent: 11001 \r\n=========== Number Converter ==========\r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Display Conversion History\r\n4. Quit\r\n=====================================\r\nEnter your choice (1-4): ","doc":2,"seq":564,"ms":3598905,"op":"terminal.output"}
+{"version":3,"changes":[{"offset":150,"length":0,"text":"Decimal to Binary: 25 = 11001 \n"}],"doc":3,"seq":565,"ms":3598938,"op":"edit"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"1","doc":2,"seq":566,"ms":3600095,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"\r\nEnter a binary number: ","doc":2,"seq":567,"ms":3600610,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"1","doc":2,"seq":568,"ms":3603290,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"1","doc":2,"seq":569,"ms":3603536,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"0","doc":2,"seq":570,"ms":3604486,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"0","doc":2,"seq":571,"ms":3604680,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"1","doc":2,"seq":572,"ms":3606571,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"1","doc":2,"seq":573,"ms":3607105,"op":"terminal.output"}
+{"executionId":"3dacde14-6dc7-4ff3-b882-d3b7185bba3d","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"\r\nDecimal: 51\r\n=========== Number Converter ==========\r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Display Conversion History\r\n4. Quit\r\n=====================================\r\nEnter your choice (1-4): ","doc":2,"seq":574,"ms":3607948,"op":"terminal.output"}
+{"version":4,"changes":[{"offset":181,"length":0,"text":"Binary to Decimal: 110011 = 51\n"}],"doc":3,"seq":575,"ms":3607981,"op":"edit"}
