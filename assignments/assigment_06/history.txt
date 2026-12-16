@@ -1,1 +1,7 @@
 Binary to Decimal: 1011 = 11
+Binary to Decimal: 1011 = 11
+Decimal to Binary: 25 = 11001 
+Binary to Decimal: 11001 = 25
+Decimal to Binary: 25 = 11001 
+Decimal to Binary: 25 = 11001 
+Binary to Decimal: 110011 = 51

@@ -48,12 +48,12 @@ int binaryToDecimal(string binary)
 }
 string decimalToBinary(int decimal)
 {
+
     string binary = " ";
-    int temp = decimal;
-    for (int i = 0; i < 4; i++)
+    while (decimal > 0)
     {
-        binary = to_string(temp % 2) + binary;
-        temp = temp / 2;
+        binary = to_string(decimal % 2) + binary;
+        decimal = decimal / 2;
     }
     return binary;
 }
@@ -69,13 +69,32 @@ void saveConversionHistory(string conversionType,
         file << result << endl;
         file.close();
     }
+    else
+    {
+        cout << "Error: could not save history." << endl;
+    }
 }
 void displayConversionHistory()
 {
     ifstream file("history.txt");
-    if
-}
+    string line;
+    bool found = false;
+    while (getline(file, line))
+    {
+        if (!found)
+        {
+            cout << "Conversion History\n";
+            found = true;
+        }
+        cout << line << endl;
+    }
+    if (!found)
+    {
+        cout << "No conversion history found. " << endl;
 
+        file.close();
+    }
+}
 int main()
 {
     int choice;
@@ -105,20 +124,24 @@ int main()
         else if (choice == 2)
         {
             int decimal;
-            cout << "Enter a decimal number (0-15): ";
+            cout << "Enter a decimal number : ";
             cin >> decimal;
-            if (decimal < 0 || decimal > 15)
+            if (decimal < 0)
             {
-                cout << "Error: Decimal number must be between 0 and 15." << endl;
+                cout << "Error: Enter a whole number 0 or higier." << endl;
             }
             else
             {
                 string binary = decimalToBinary(decimal);
-                cout << "Binary: " << binary << endl;
+                cout << "Binary equivalent: " << binary << endl;
                 saveConversionHistory("Decimal to Binary",
                                       to_string(decimal),
                                       binary);
             }
+        }
+        else if (choice == 3)
+        {
+            displayConversionHistory();
         }
         else if (choice == 4)
         {

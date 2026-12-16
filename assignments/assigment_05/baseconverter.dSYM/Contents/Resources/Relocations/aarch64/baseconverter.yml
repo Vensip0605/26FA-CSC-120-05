@@ -2,7 +2,7 @@
 triple:          'arm64-apple-darwin'
 binary-path:     '/Users/shauryapatel/courses/26FA-CSC-120-05/assignments/assigment_05/baseconverter'
 relocations:
-  - { offset: 0x55C7, size: 0x8, addend: 0x0, symName: __ZStL8__ioinit, symObjAddr: 0x2076D, symBinAddr: 0x10000C000, symSize: 0x0 }
+  - { offset: 0x55C7, size: 0x8, addend: 0x0, symName: __ZStL8__ioinit, symObjAddr: 0x2073A, symBinAddr: 0x10000C000, symSize: 0x0 }
   - { offset: 0x5704, size: 0x8, addend: 0x0, symName: __GLOBAL__sub_I_baseconverter.cpp, symObjAddr: 0x24B4, symBinAddr: 0x1000026D0, symSize: 0x14 }
   - { offset: 0x571B, size: 0x8, addend: 0x0, symName: __Z41__static_initialization_and_destruction_0v, symObjAddr: 0x2478, symBinAddr: 0x100002694, symSize: 0x3C }
   - { offset: 0x5766, size: 0x8, addend: 0x0, symName: __ZNSt15__new_allocatorIcE8allocateEmPKv, symObjAddr: 0x1F48, symBinAddr: 0x100002630, symSize: 0x64 }
