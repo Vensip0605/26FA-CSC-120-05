@@ -368,3 +368,12 @@
 {"executionId":"7fc4f340-7a51-428b-87f4-33ed58b19a37","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"2","doc":2,"seq":367,"ms":1323963,"op":"terminal.output"}
 {"executionId":"7fc4f340-7a51-428b-87f4-33ed58b19a37","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"5","doc":2,"seq":368,"ms":1325063,"op":"terminal.output"}
 {"executionId":"7fc4f340-7a51-428b-87f4-33ed58b19a37","terminalId":"6e178d18-e774-48cc-94a8-3b18205c77cf","data":"\r\nError: Decimal number must be between 0 and 15.\r\n=========== Number Converter ==========\r\nBase Conversion program\r\n1. Convert Binary to Decimal\r\n2. Convert Decimal to Binary\r\n3. Display Conversion History\r\n4. Quit\r\n=====================================\r\nEnter your choice (1-4): ","doc":2,"seq":369,"ms":1325723,"op":"terminal.output"}
+{"version":356,"changes":[{"offset":1166,"length":10,"text":""}],"doc":1,"seq":370,"ms":2898412,"op":"edit"}
+{"version":357,"changes":[{"offset":1165,"length":1,"text":""}],"doc":1,"seq":371,"ms":2899497,"op":"edit"}
+{"version":358,"changes":[{"offset":1165,"length":0,"text":"w"}],"doc":1,"seq":372,"ms":2900525,"op":"edit"}
+{"version":359,"changes":[{"offset":1166,"length":0,"text":"h"}],"doc":1,"seq":373,"ms":2901062,"op":"edit"}
+{"version":360,"changes":[{"offset":1167,"length":0,"text":"i"}],"doc":1,"seq":374,"ms":2901324,"op":"edit"}
+{"version":361,"changes":[{"offset":1168,"length":0,"text":"l"}],"doc":1,"seq":375,"ms":2901538,"op":"edit"}
+{"version":362,"changes":[{"offset":1169,"length":0,"text":"e"}],"doc":1,"seq":376,"ms":2902086,"op":"edit"}
+{"version":363,"changes":[{"offset":1170,"length":0,"text":" "}],"doc":1,"seq":377,"ms":2903305,"op":"edit"}
+{"version":364,"changes":[{"offset":1171,"length":0,"text":"("}],"doc":1,"seq":378,"ms":2904207,"op":"edit"}
