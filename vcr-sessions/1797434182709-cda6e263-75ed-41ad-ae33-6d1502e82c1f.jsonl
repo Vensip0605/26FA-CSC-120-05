@@ -8,3 +8,12 @@
 {"executionId":"f9a6ffd5-e95a-4354-8b98-2796f2ac08bc","processId":-1,"doc":1,"seq":7,"ms":30161,"op":"task.processStart"}
 {"executionId":"f9a6ffd5-e95a-4354-8b98-2796f2ac08bc","exitCode":-1,"doc":1,"seq":8,"ms":30457,"op":"task.processEnd"}
 {"executionId":"f9a6ffd5-e95a-4354-8b98-2796f2ac08bc","doc":1,"seq":9,"ms":30458,"op":"task.end"}
+{"executionId":"f5b0d208-f0a6-4e70-9950-c3187b1e50d6","name":"C/C++: g++ build active file","type":"cppbuild","doc":1,"seq":10,"ms":40720,"op":"task.start"}
+{"executionId":"f5b0d208-f0a6-4e70-9950-c3187b1e50d6","processId":-1,"doc":1,"seq":11,"ms":40733,"op":"task.processStart"}
+{"executionId":"f5b0d208-f0a6-4e70-9950-c3187b1e50d6","exitCode":-1,"doc":1,"seq":12,"ms":41010,"op":"task.processEnd"}
+{"executionId":"f5b0d208-f0a6-4e70-9950-c3187b1e50d6","doc":1,"seq":13,"ms":41011,"op":"task.end"}
+{"executionId":"fcc521a2-7ccb-40ea-8bff-5044b7603b13","name":"C/C++: g++ build active file","type":"cppbuild","doc":1,"seq":14,"ms":72797,"op":"task.start"}
+{"executionId":"fcc521a2-7ccb-40ea-8bff-5044b7603b13","processId":-1,"doc":1,"seq":15,"ms":72805,"op":"task.processStart"}
+{"executionId":"fcc521a2-7ccb-40ea-8bff-5044b7603b13","exitCode":0,"doc":1,"seq":16,"ms":73574,"op":"task.processEnd"}
+{"executionId":"fcc521a2-7ccb-40ea-8bff-5044b7603b13","doc":1,"seq":17,"ms":73576,"op":"task.end"}
+{"executionId":"e0dd73d0-46f0-4f08-abc8-5c40c399b302","name":"C/C++: g++ build and debug active file","type":"cppdbg","noDebug":true,"doc":1,"seq":18,"ms":73616,"op":"debug.start"}
